@@ -1,0 +1,2635 @@
+sent_written,sent_meant,gt,punct_type,mt_broken,mt_clean,gemma_gemba_A,gemma_gemba_A_raw,gemma_gemba_B,gemma_gemba_B_raw,gemma_gemba_C,gemma_gemba_D,gemma_gemba_random,gemma_gemba_empty,gemma_mqm_A,gemma_mqm_A_overall,gemma_mqm_A_errors,gemma_mqm_A_raw,gemma_mqm_B,gemma_mqm_B_overall,gemma_mqm_B_errors,gemma_mqm_B_raw,gemma_mqm_C,gemma_mqm_C_overall,gemma_mqm_D,gemma_mqm_D_overall,gemma_mqm_random,gemma_mqm_random_overall,gemma_mqm_random_raw,gemma_mqm_empty,gemma_mqm_empty_overall,gemma_mqm_empty_raw
+Chanting the choir raised the volume as the celebrant intoned the prayer.,"Chanting, the choir raised the volume as the celebrant intoned the prayer.","धर्मगुरू प्रार्थना म्हणत असताना, घोष करणाऱ्या गायकवृंदाने आवाज वाढवला.",Comma,गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच आहे.,"गाण्यासारखेच, कोरने प्रार्थनावर प्रार्थना करण्यासारखेच वजन वाढला.",0,0,85,85,0,85,0,0,10.0,10.0,"[{""text"": ""गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच आहे"", ""severity"": ""critical"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच आहे"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",85,85,"[{""text"": ""धर्मगुरू"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""घोष करणाऱ्या"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""धर्मगुरू"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""घोष करणाऱ्या"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""धर्मगुरू"" (Dharma Guru)**: While it translates to ""spiritual teacher,"" it's not the most accurate term for a ""celebrant"" in this context. A more suitable word would be ""उत्सवप्रमुख"" (utsavpramukh) or ""प्रार्थना करणारा"" (prarthana karanara).
+
+* **""घोष करणाऱ्या"" (ghosh karanarya)**: This phrase is grammatically correct but sounds a bit awkward. A smoother translation could be ""गायकांनी"" (gaaykaanee) or ""गायकवृंदाने"" (gaaykavrundane). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",0.0,0.0,85,85,0.0,0.0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच आहे"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",10,10,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi text is a repetitive phrase that doesn't convey any meaningful information. It's clearly not a translation of the empty English source."
+"A six-month-old calf was submitted for examination, showing lameness in all four legs which had been present since soon after birth.","A six-month-old calf was submitted for examination, showing lameness in all four legs, which had been present since soon after birth.","तपासणीसाठी आणलेल्या सहा महिन्यांच्या एका वासराला चारही पायांत लंगडेपणा दिसत होता, जो जन्मानंतर लगेचच सुरू झाला होता.",Comma,"६ महिन्यांची एक कादंबरी परीक्षण करण्यात आली, जे सर्व चार पैरोंमध्ये लॅमेनेस प्रदर्शित होते, जो जन्मानंतर लवकरच उपस्थित होते.","६ महिन्यांची एक कल्फ परीक्षण करण्यात आली होती, ज्यामध्ये चार पैरोंमध्ये लॅमेनेस होता, जो जन्मानंतर लवकरच उपस्थित होता.",60,60,95,95,60,95,0,70,70.0,70.0,"[{""text"": ""कादंबरी"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""जन्मानंतर लवकरच"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""कादंबरी"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""जन्मानंतर लवकरच"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""कादंबरी""** is the Marathi word for ""novel"", not ""calf"". This is a major error in terminology.
+* **""जन्मानंतर लवकरच""**  while grammatically correct, sounds a bit awkward. A more natural phrasing in Marathi would be something like ""जन्माच्या लवकरच"" or ""जन्माच्या काही दिवसांनी"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""वासराला"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""जन्मानंतर लगेचच"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""वासराला"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""जन्मानंतर लगेचच"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""वासराला""**: While understandable, ""वासर"" is a more common term for a young cow. ""बळी"" or ""गोवंश"" might be more appropriate depending on the context.
+* **""जन्मानंतर लगेचच""**: This phrase is grammatically correct but a bit clunky. A smoother translation could be ""जन्मानंतर लवकरच"" or ""जन्माच्या लवकरच"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",70.0,70.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""६ महिन्यांची एक कादंबरी परीक्षण करण्यात आली, जे सर्व चार पैरोंमध्ये लॅमेनेस प्रदर्शित होते, जो जन्मानंतर लवकरच उपस्थित होते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""६ महिन्यांची एक कादंबरी परीक्षण करण्यात आली"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""जो सर्व चार पैरोंमध्ये लॅमेनेस प्रदर्शित होते"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""जन्मानंतर लवकरच उपस्थित होते"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi text seems to describe a medical case study, likely about a lamb or a similar animal. However, the phrase ""६ महिन्यांची एक कादंबरी"" (a six-month-old story) is nonsensical and suggests a misunderstanding of the source material.  
+
+The rest of the text describes lameness in all four legs, present shortly after birth. This could be a possible translation of a medical report, but without the original English source, it's impossible to confirm the accuracy. 
+
+
+Let me know if you have another translation to evaluate!"
+Planning authorities should provide alternative locations for small businesses which are or would be offensive in a residential area.,"Planning authorities should provide alternative locations for small businesses, which are or would be offensive in a residential area.","नियोजन प्राधिकरणांनी लहान व्यवसायांसाठी पर्यायी जागा उपलब्ध करून दिल्या पाहिजेत, जे निवासी क्षेत्रात आक्षेपार्ह आहेत किंवा असतील.",Comma,"प्लॅनिंग प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासीय क्षेत्रात आक्रामक आहे किंवा असेल.","योजना प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासीय क्षेत्रात आक्रामक आहे किंवा असेल.",85,85,95,95,85,95,0,70,85.0,85.0,"[{""text"": ""आक्रामक"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""जो एक आवासीय क्षेत्रात"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""आक्रामक"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""जो एक आवासीय क्षेत्रात"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""आक्रामक"" (offensive)**: While the word ""आक्रामक"" can mean offensive, it's not the most precise term in this context. A better translation would be something like ""अनुकूल"" (suitable) or ""उचित"" (appropriate). 
+* **""जो एक आवासीय क्षेत्रात""**: This phrase is grammatically correct but a bit clunky. A smoother translation could be ""जो आवासीय क्षेत्रात असतात किंवा असतील"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""आक्षेपार्ह आहेत किंवा असतील"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""आक्षेपार्ह आहेत किंवा असतील"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""आक्षेपार्ह आहेत किंवा असतील""** - While grammatically correct, this phrase is a bit clunky and could be improved for smoother flow. A more natural phrasing might be ""जो आक्षेपार्ह असू शकतात"" or ""जो निवासी क्षेत्रात अक्षेपार्ह ठरू शकतात"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",85.0,85.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""प्लॅनिंग प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासीय क्षेत्रात आक्रामक आहे किंवा असेल."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""प्लॅनिंग प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासीय क्षेत्रात आक्रामक आहे किंवा असेल."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+As the machine develops the forms we use to record data from past projects will be amended.,"As the machine develops, the forms we use to record data from past projects will be amended.","जसजशी यंत्रणा विकसित होईल, तसतसे मागील प्रकल्पांतील डेटा रेकॉर्ड करण्यासाठी आम्ही वापरत असलेले फॉर्म्स सुधारित केले जातील.",Comma,"मशीन विकसित करीत, आम्ही गेल्या प्रोजेक्ट्सच्या डेटा रिकॉर्डिंगसाठी वापरल्याचे फॉर्म संशोधित केले जातील.","मशीन विकसित झाल्यानंतर, आपण गेल्या प्रोजेक्ट्सच्या डेटाने रिकॉर्ड करण्यासाठी वापरले जाणाऱ्या फॉर्म बदलले जातील.",90,90,90,90,90,95,0,70,85.0,85.0,"[{""text"": ""विकसित करीत"", ""severity"": ""minor"", ""category"": ""fluency""}, {""text"": ""संशोधित केले जातील"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""विकसित करीत"", ""severity"": ""minor"", ""category"": ""fluency""},
+    {""text"": ""संशोधित केले जातील"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""विकसित करीत""**: While grammatically correct,  ""विकसित करीत""  implies an ongoing process. A more natural phrasing in Marathi would be ""विकसित झाल्यावर"" (when the machine develops) or ""विकसित होत असताना"" (as the machine is developing).
+* **""संशोधित केले जातील""**: This phrasing sounds a bit formal and passive. A more natural and active way to express this would be ""संशोधित करू"", ""संशोधित करण्यात येतील"", or ""आम्ही संशोधित करू"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""रेकॉर्ड करण्यासाठी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""रेकॉर्ड करण्यासाठी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",85.0,85.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""मशीन विकसित करीत, आम्ही गेल्या प्रोजेक्ट्सच्या डेटा रिकॉर्डिंगसाठी वापरल्याचे फॉर्म संशोधित केले जातील."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""मशीन विकसित करीत"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""गेल्या प्रोजेक्ट्सच्या डेटा रिकॉर्डिंगसाठी"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""overall_score"": 50** - The Marathi text seems to be about data recording for past projects in the context of developing a machine. However, without an English source, it's impossible to determine the exact meaning and if it accurately reflects a potential English source. 
+
+* **""errors"":**
+    * **""मशीन विकसित करीत""**:  This phrase implies the development of a machine is ongoing. Without context from the English source, it's unclear if this is a relevant action or if the English source discussed machine development.
+    * **""गेल्या प्रोजेक्ट्सच्या डेटा रिकॉर्डिंगसाठी""**: This phrase suggests data recording for past projects. Again, without the English source, we can't confirm if this is a relevant action or if the English source mentioned past project data. 
+
+
+
+Let me know if you have the English source, and I can provide a more accurate evaluation."
+"As mentioned, first impressions can be misleading.","As mentioned first, impressions can be misleading.","आधी सांगितल्याप्रमाणे, पहिली छाप फसवी असू शकते.",Comma,"असे म्हणतात की, पहिली छाप चुकीची होऊ शकते.","पहिल्यांदा उल्लेख झाल्यानंतर, प्रमाणात त्रास होऊ शकते.",90,90,95,95,85,95,0,90,90.0,90.0,"[{""text"": ""असे म्हणतात की"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""असे म्हणतात की"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",95,95,"[{""text"": ""फसवी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""फसवी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""फसवी""**  while grammatically correct,  sounds a bit too informal for this context. A more formal and precise word like ""गलत"" (wrong) or ""भ्रामक"" (misleading) might be more suitable.",85.0,85.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""असे म्हणतात की, पहिली छाप चुकीची होऊ शकते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",70,70,"```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""असे म्हणतात की"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""पहिली छाप चुकीची होऊ शकते"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 70
+
+The Marathi translation conveys a meaning related to the concept of ""first impressions"" or ""first attempts"" being potentially flawed. While it's not a direct translation of an English source, it's a common proverb-like saying in Marathi.
+
+* **Errors:**
+
+    * **""असे म्हणतात की""**: This phrase (""they say that"") is a bit wordy and could be simplified in a more direct translation.
+    * **""पहिली छाप चुकीची होऊ शकते""**: This phrase is grammatically correct but sounds a bit clunky. A more natural phrasing might be ""पहिली छाप चुकीची असू शकते"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!"
+To get a clean assembly load the assembled equals table before the assembly is run.,"To get a clean assembly, load the assembled equals table before the assembly is run.","स्वच्छ असेंब्ली मिळवण्यासाठी, असेंब्ली चालण्यापूर्वी जुळलेला इक्वल्स टेबल लोड करा.",Comma,एक स्वच्छ सत्र मिळवण्यासाठी सत्र चालवण्यापूर्वी सत्र समान टेबल लोड करतात.,"एक स्वच्छ सत्र प्राप्त करण्यासाठी, सत्र चालण्यापूर्वी सत्र समान टेबल लोड करा.",85,85,95,95,85,95,0,70,70.0,70.0,"[{""text"": ""सत्र समान टेबल"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""लोड करतात"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""सत्र समान टेबल"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""लोड करतात"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""सत्र समान टेबल""**:  While the meaning is understandable, ""सत्र समान टेबल"" is not the most accurate terminology. A more precise translation would be something like ""सत्र समतुल्यता टेबल"" or ""सत्र समानता टेबल"". 
+* **""लोड करतात""**: This implies a passive action, which isn't quite right in the context. A more active and natural phrasing would be ""लोड करा"" or ""लोड करावा"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""जुळलेला"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""इक्वल्स टेबल"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""जुळलेला"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""इक्वल्स टेबल"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""जुळलेला""**: While understandable, a more precise term like ""संगठित"" or ""समायोजित"" might be more accurate in this context.
+* **""इक्वल्स टेबल""**:  ""समानता टेबल"" or ""समानता तालिका"" would be more idiomatic and clear in Marathi. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",80.0,80.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""एक स्वच्छ सत्र मिळवण्यासाठी सत्र चालवण्यापूर्वी सत्र समान टेबल लोड करतात."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""एक स्वच्छ सत्र मिळवण्यासाठी सत्र चालवण्यापूर्वी सत्र समान टेबल लोड करतात"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation seems to be describing a process of loading a table before starting a session to achieve a clean session. However, without an English source, it's impossible to determine if this accurately reflects the intended meaning. 
+
+The sentence structure is grammatically correct in Marathi, but the lack of context makes it difficult to assess its accuracy and relevance."
+Executors delay giving information about substantial deviations from agreed dates. Because of this action cannot be taken in time.,"Executors delay giving information about substantial deviations from agreed dates. Because of this, action cannot be taken in time.",अंमलबजावणी करणारे मान्य केलेल्या तारखांपासून महत्त्वपूर्ण विचलनाबद्दल माहिती देण्यास विलंब करतात. यामुळे वेळेत कारवाई करता येत नाही.,Comma,कार्यकर्त्यांनी अनुमोदित तारीखंपासून महत्त्वाचे विचलन माहिती देण्याची देरी केली आहे. कारण ही कारवाई वेळेत केली जाऊ शकत नाही.,"कार्यकर्त्यांनी अनुमोदित तारीखंपासून महत्त्वाचे विचलन माहिती देण्याची देरी केली. यामुळे, कारवाई वेळेत करण्यात येत नाही.",90,90,95,95,90,95,0,70,90.0,90.0,"[{""text"": ""कार्यकर्त्यांनी"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""अनुमोदित तारीखंपासून"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""कार्यकर्त्यांनी"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""अनुमोदित तारीखंपासून"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""कार्यकर्त्यांनी""**: While technically correct, ""executors"" is a more formal term. A more natural Marathi word might be ""कार्यकारी"" or ""प्रबंधक"".
+* **""अनुमोदित तारीखंपासून""**: This phrase is a bit clunky. A smoother translation could be ""ठरवलेल्या तारखेपासून"" or ""संध्याने ठरवलेल्या तारखेपासून"". 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",90,90,"[{""text"": ""अंमलबजावणी करणारे"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""मान्य केलेल्या तारखांपासून"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""अंमलबजावणी करणारे"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""मान्य केलेल्या तारखांपासून"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""अंमलबजावणी करणारे""**: While technically correct, ""Executors"" is a more concise and common term in this context. ""अंमलबजावणी करणारे"" is a bit wordy.
+* **""मान्य केलेल्या तारखांपासून""**:  ""Agreed dates"" is a more natural and idiomatic phrase in English. ""मान्य केलेल्या तारखांपासून"" is grammatically correct but could be slightly improved for fluency. 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",90.0,90.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""कार्यकर्त्यांनी अनुमोदित तारीखंपासून महत्त्वाचे विचलन माहिती देण्याची देरी केली आहे. कारण ही कारवाई वेळेत केली जाऊ शकत नाही"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कार्यकर्त्यांनी अनुमोदित तारीखंपासून महत्त्वाचे विचलन माहिती देण्याची देरी केली आहे. कारण ही कारवाई वेळेत केली जाऊ शकत नाही."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+These glycans are poorly transferred to proteins resulting in unoccupied glycosylation sequons.,"These glycans are poorly transferred to proteins, resulting in unoccupied glycosylation sequons.","हे ग्लायकन्स प्रथिनांमध्ये अपुरे हस्तांतरित होतात, परिणामी ग्लायकोसिलेशन सिक्वॉन्स रिक्त राहतात.",Comma,हे ग्लाइकॅन अज्ञात ग्लाइकॉसिलेशन शेकून परिणामस्वरूप प्रोटीनमध्ये खराब प्रसारित होते.,"हे ग्लाइकॅन प्रोटीनमध्ये खराब प्रसारित होते, ज्यामुळे अज्ञात ग्लाइकोसिलाशन अनुकूलन होत जाते.",60,60,95,95,60,95,0,70,60.0,60.0,"[{""text"": ""अज्ञात"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""शेकून"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""प्रसारित होते"", ""severity"": ""major"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 60,
+  ""errors"": [
+    {""text"": ""अज्ञात"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""शेकून"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""प्रसारित होते"", ""severity"": ""major"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""अज्ञात"" (unknown):**  This word doesn't fit the context. The intended meaning is likely ""unoccupied"" or ""available"".
+* **""शेकून"" (shaking):** This word is incorrect. The intended meaning is likely ""sites"" or ""sequences"".
+* **""प्रसारित होते"" (were transmitted):** This phrasing is awkward and doesn't accurately convey the meaning of ""transferred"". A better translation might be ""परिणामस्वरूप प्रोटीनमध्ये स्थानांतरित होत नाहीत"" (are not transferred to proteins). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""ग्लॅयकोसिलेशन सिक्वॉन्स"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""ग्लॅयकोसिलेशन सिक्वॉन्स"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""ग्लॅयकोसिलेशन सिक्वॉन्स""**  While technically not incorrect, the more common and precise Marathi term for ""glycosylation sequons"" is ""ग्लूकोसिलेशन स्थळे"" (glucosylation sthale). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",60.0,60.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""हे ग्लाइकॅन अज्ञात ग्लाइकॉसिलेशन शेकून परिणामस्वरूप प्रोटीनमध्ये खराब प्रसारित होते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""हे ग्लाइकॅन अज्ञात ग्लाइकॉसिलेशन शेकून परिणामस्वरूप प्रोटीनमध्ये खराब प्रसारित होते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"X is an effective acute, oral treatment for migraine with a rapid onset of action","X is an effective acute, oral treatment for migraine, with a rapid onset of action","एक्स हे मायग्रेनसाठी एक प्रभावी तीव्र, तोंडी उपचार आहे, ज्याची क्रिया जलद सुरु होते.",Comma,"X हा एक प्रभावी, अस्थिर, मौखिक उपचार आहे माइग्रेनचा एक त्वरित सुरुवात","X हा एक प्रभावी, मौखिक उपचार आहे, माइग्रेन, एक त्वरित कारवाई सुरू आहे",70,70,95,95,70,95,0,60,70.0,70.0,"[{""text"": ""अस्थिर"", ""severity"": ""major"", ""category"": ""accuracy""}, {""text"": ""माइग्रेनचा"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""अस्थिर"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""माइग्रेनचा"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""अस्थिर"" (unstable)** is not the correct term to describe an acute treatment.  A more appropriate word would be ""तेज"" (rapid) or ""प्रभावी"" (effective). This is a major error in accuracy.
+* **""माइग्रेनचा"" (of migraine)**  While grammatically correct, it's a bit wordy. A more concise option would be ""माइग्रेनसाठी"" (for migraine). This is a minor error in terminology. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""तीव्र"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""तीव्र"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""तीव्र""**  while meaning ""acute"" in Marathi,  it's more commonly used to describe something sudden or severe. In medical contexts, a more precise term like ""प्रारंभिक"" (initial) or ""तत्काळ"" (immediate) might be more appropriate for ""acute"" when referring to the onset of action of a treatment. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",70.0,70.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""X हा एक प्रभावी, अस्थिर, मौखिक उपचार आहे माइग्रेनचा एक त्वरित सुरुवात"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""X हा एक प्रभावी, अस्थिर, मौखिक उपचार आहे माइग्रेनचा एक त्वरित सुरुवात"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+No newspaper is completely unbiased in my expert opinion.,"No newspaper is completely unbiased, in my expert opinion.","माझ्या तज्ञांच्या मते, कोणतेही वृत्तपत्र पूर्णपणे निःपक्षपाती नसते.",Comma,कोणताही अखबार माझ्या विशेषज्ञाच्या दृष्टीने पूर्णपणे अवरुद्ध नाही.,कोणताही अखबार माझ्या विशेषज्ञच्या दृष्टीने पूर्णपणे अशुद्ध नाही.,75,75,95,95,75,95,0,70,80.0,80.0,"[{""text"": ""अवरुद्ध"", ""severity"": ""major"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 80,
+  ""errors"": [
+    {""text"": ""अवरुद्ध"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""अवरुद्ध""**  means ""blocked"" or ""obstructed"".  A more accurate Marathi word for ""unbiased"" in this context would be ""निष्पक्ष"" (nispash).",95,95,"[{""text"": ""तज्ञांच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""तज्ञांच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""तज्ञांच्या""** - While grammatically correct, it's slightly awkward. A more natural phrasing in Marathi would be ""माझ्या तज्ञ मते"" (in my expert opinion). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",80.0,80.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""कोणताही अखबार माझ्या विशेषज्ञाच्या दृष्टीने पूर्णपणे अवरुद्ध नाही"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कोणताही अखबार माझ्या विशेषज्ञाच्या दृष्टीने पूर्णपणे अवरुद्ध नाही."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Steam for example is just as damaging as acid for that material.,"Steam, for example, is just as damaging as acid for that material.","उदाहरणार्थ, त्या सामग्रीसाठी वाफ ॲसिडइतकीच हानिकारक आहे.",Comma,"उदाहरणार्थ, स्टीम ही सामग्रीसाठी एसिडसारखे हानिकारक आहे.","उदाहरणार्थ, स्टीम ही सामग्रीसाठी एसिड만큼 हानिकारक आहे.",95,95,95,95,95,95,0,80,95.0,95.0,"[{""text"": ""एसिडसारखे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""एसिडसारखे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""एसिडसारखे""**  While grammatically correct,  ""एसिडसारखे""  (like acid)  could be considered slightly less natural in this context. A more idiomatic Marathi phrase might be ""एकाच प्रकारे हानिकारक"" (equally harmful) or ""एकाच पातळीवर हानिकारक"" (harmful to the same extent). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""ॲसिडइतकीच"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""ॲसिडइतकीच"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+```",95.0,95.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""उदाहरणार्थ, स्टीम ही सामग्रीसाठी एसिडसारखे हानिकारक आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""उदाहरणार्थ"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""स्टीम ही सामग्रीसाठी एसिडसारखे हानिकारक आहे."", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""उदाहरणार्थ"" (For example):** While not grammatically incorrect, it feels out of place without a preceding context.  A good translation would likely start with a sentence setting up the example.
+* **""स्टीम ही सामग्रीसाठी एसिडसारखे हानिकारक आहे."" (Steam is harmful like acid for the material):** This sentence is grammatically correct but lacks context.  It's unclear what ""material"" is being referred to.  A good translation would specify the material and provide more context about the harmfulness of steam. 
+
+
+
+The translation seems to be attempting to convey a point about the potential dangers of steam, but without the original English source, it's difficult to assess the accuracy and completeness of the message."
+"My favourite opera composers are Verdi, Puccini, Mozart and Gilbert and Sullivan.","My favourite opera composers are Verdi, Puccini, Mozart, and Gilbert and Sullivan.","माझे आवडते ऑपेरा संगीतकार व्हेर्डी, पुचिनी, मोझार्ट, आणि गिल्बर्ट व सुलिव्हन हे आहेत.",Comma,"माझे पसंदीदा ऑपेरा कॉम्पोरेटर वर्डी, पुक्सिनी, मॉझार्ट आणि गेलबर्ट आणि सुलिवान आहेत.","माझे पसंदीदा ऑपेरा कॉम्पोरेटर वर्डी, पुक्सिनी, मॉझार्ट आणि गिल्बर्ट आणि सुलिवान आहेत.",95,95,95,95,95,95,0,90,95.0,95.0,"[{""text"": ""पुक्सिनी"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""पुक्सिनी"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""पुक्सिनी""** should be **""पुकिनी""** in Marathi. 
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""हे आहेत"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""हे आहेत"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",95.0,95.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""माझे पसंदीदा ऑपेरा कॉम्पोरेटर वर्डी, पुक्सिनी, मॉझार्ट आणि गेलबर्ट आणि सुलिवान आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""माझे पसंदीदा ऑपेरा कॉम्पोरेटर वर्डी, पुक्सिनी, मॉझार्ट आणि गेलबर्ट आणि सुलिवान आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+The only problem with the new project established in the desert at high cost is the lack of good access roads.,"The only problem with the new project, established in the desert at high cost, is the lack of good access roads.",मोठ्या खर्चात वाळवंटी प्रदेशात उभारलेल्या नवीन प्रकल्पाची एकमेव समस्या म्हणजे चांगल्या प्रवेश मार्गांची कमतरता आहे.,Comma,नवीन प्रोजेक्टची एकमात्र समस्या उच्च किंमतसाठी रेगिस्तानमध्ये स्थापित आहे चांगली प्रवेश मार्ग कमी आहे.,"नव्या प्रोजेक्टची एकमात्र समस्या, उच्च किंमतसाठी रेगिस्तानमध्ये स्थापित आहे, चांगले प्रवेश मार्ग कमी आहे.",75,75,95,95,85,95,0,30,70.0,70.0,"[{""text"": ""उच्च किंमतसाठी"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""स्थापित आहे"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""चांगली प्रवेश मार्ग कमी आहे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""उच्च किंमतसाठी"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""स्थापित आहे"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""चांगली प्रवेश मार्ग कमी आहे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""उच्च किंमतसाठी""**:  While grammatically correct, it sounds awkward in this context. A better phrasing would be ""उच्च खर्चाने"" or ""उच्च खर्चाने स्थापित"".
+* **""स्थापित आहे""**:  This verb tense is passive and doesn't flow well with the rest of the sentence. An active voice like ""स्थापित केले"" would be more natural.
+* **""चांगली प्रवेश मार्ग कमी आहे""**: This phrase is grammatically correct but sounds a bit clunky. A smoother translation could be ""अच्छे प्रवेश मार्ग कमी आहेत"" or ""प्रवेश मार्गांची कमतरता आहे"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""उभारलेल्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""उभारलेल्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""उभारलेल्या""** - While grammatically correct, ""उभारलेल्या""  sounds a bit formal and technical. A more natural phrasing in this context might be ""स्थापित केलेल्या"" or ""बनावलेल्या"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",70.0,70.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""नवीन प्रोजेक्टची एकमात्र समस्या उच्च किंमतसाठी रेगिस्तानमध्ये स्थापित आहे चांगली प्रवेश मार्ग कमी आहे"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",10,10,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""नवीन प्रोजेक्टची एकमात्र समस्या उच्च किंमतसाठी रेगिस्तानमध्ये स्थापित आहे चांगली प्रवेश मार्ग कमी आहे"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi text appears to be a sentence about a new project facing challenges due to its location in a desert and lack of good access. However, it is completely unrelated to the provided empty English source."
+Having failed in all previous attempts he evolved a new plan which surprised everybody.,"Having failed in all previous attempts, he evolved a new plan which surprised everybody.","मागील सर्व प्रयत्नांमध्ये अपयशी ठरल्यानंतर त्याने एक नवीन योजना आखली, ज्यामुळे सर्वांना आश्चर्य वाटले.",Comma,यापूर्वी सर्व प्रयत्न विफल झाल्यानंतर त्याने एक नवीन योजना विकसित केली जो सर्वांना आश्चर्यचकित केले.,"गेल्या सर्व प्रयत्न विफल झाल्यानंतर, त्याने एक नवीन योजना विकसित केली जो सर्वांना आश्चर्यचकित केले.",95,95,95,95,95,95,0,90,90.0,90.0,"[{""text"": ""जो"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""जो"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""जो""**  - While grammatically correct,  it sounds a bit awkward in this context. A more natural phrasing would be "" ज्याने""  or "" ज्यामुळे"". 
+
+
+Let me know if you'd like me to evaluate another translation!",95,95,"[{""text"": ""आश्चर्य वाटले"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""आश्चर्य वाटले"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",90.0,90.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""यापूर्वी सर्व प्रयत्न विफल झाल्यानंतर त्याने एक नवीन योजना विकसित केली जो सर्वांना आश्चर्यचकित केले"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""यापूर्वी सर्व प्रयत्न विफल झाल्यानंतर त्याने एक नवीन योजना विकसित केली जो सर्वांना आश्चर्यचकित केले"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation makes sense grammatically, but it lacks context.  Since the English source is empty, the Marathi text appears to be a standalone sentence with no clear connection to anything.  
+
+* **Accuracy:** The major issue is the lack of connection to a source. The translation presents a complete thought, but without knowing what ""attempts"" or ""plan"" it refers to, the meaning is incomplete."
+When the film was developed none of the pictures proved satisfactory.,"When the film was developed, none of the pictures proved satisfactory.",फिल्म डेव्हलप झाल्यावर एकही फोटो समाधानकारक निघाला नाही.,Comma,चित्रपट विकसित झाल्यानंतर कोणताही चित्र संतोषजनक दिसत नव्हता.,"चित्रपट विकसित झाल्यानंतर, कोणत्याही चित्र संतोषजनक साबितले नाही.",95,95,95,95,95,95,0,80,95.0,95.0,"[{""text"": ""विकसित झाल्यानंतर"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""विकसित झाल्यानंतर"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""विकसित झाल्यानंतर""**  While grammatically correct, it's a bit wordy. A more natural Marathi phrasing might be ""विकसित झाल्यावर"" or simply ""विकसित झाल्यावर"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",95,95,"[{""text"": ""डेव्हलप"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""डेव्हलप"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""डेव्हलप""**  While understandable, ""डेव्हलप"" is a more informal and technical term. A more natural and formal Marathi word for ""developed"" in this context would be ""प्रकाशित"" or ""निर्मित"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95.0,95.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""चित्रपट विकसित झाल्यानंतर कोणताही चित्र संतोषजनक दिसत नव्हता."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",5,5,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""चित्रपट विकसित झाल्यानंतर कोणताही चित्र संतोषजनक दिसत नव्हता."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+The school has adequate study facilities but hardly any sports facilities.,"The school has adequate study facilities, but hardly any sports facilities.","शाळेत अभ्यासासाठी पुरेशा सुविधा आहेत, पण क्रीडा सुविधा जवळजवळ नाहीतच.",Comma,"शाळेत पर्याप्त शिक्षण सुविधा आहे, पण काही स्पोर्ट्स सुविधा नाही.","शाळेत पर्याप्त शिक्षण सुविधा आहे, पण काही स्पोर्ट्स सुविधा नाही.",95,95,95,95,90,95,0,90,90.0,90.0,"[{""text"": ""काही"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""काही"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+```",95,95,[],"```json
+{
+  ""overall_score"": 95,
+  ""errors"": []
+}
+```",90.0,90.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""शाळेत पर्याप्त शिक्षण सुविधा आहे, पण काही स्पोर्ट्स सुविधा नाही"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""शाळेत पर्याप्त शिक्षण सुविधा आहे, पण काही स्पोर्ट्स सुविधा नाही"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+In his daily traffickings a Cairene resident is often made conscious of the suffocating pollution.,"In his daily traffickings, a Cairene resident is often made conscious of the suffocating pollution.",त्याच्या दैनंदिन प्रवासात कैरोच्या रहिवाशाला गुदमरवून टाकणाऱ्या प्रदूषणाची वारंवार जाणीव होते.,Comma,त्याचे दैनिक ट्रॅफिकमध्ये एक काहेरेन निवासी अक्सर प्रदूषणाच्या प्रदूषणाची जागरूकता मिळते.,"त्याचे दैनिक ट्रॅफिकमध्ये, काहेरेन निवासी अक्सर प्रदूषणाच्या प्रदूषणाची जागरूकता घेतली जाते.",60,60,90,90,60,90,0,20,70.0,70.0,"[{""text"": ""ट्रॅफिकमध्ये"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""प्रदूषणाच्या प्रदूषणाची"", ""severity"": ""major"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""ट्रॅफिकमध्ये"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""प्रदूषणाच्या प्रदूषणाची"", ""severity"": ""major"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""ट्रॅफिकमध्ये""**: While ""ट्रॅफिक"" is a common word for traffic, it doesn't quite capture the nuance of ""traffickings"" which implies a broader range of daily activities and interactions. A more accurate translation might be ""दैनंदिन जीवनात"" or ""दैनंदिन क्रियाकलापांमध्ये"".
+
+* **""प्रदूषणाच्या प्रदूषणाची""**: This phrase is redundant. ""प्रदूषणाची जागरूकता"" is sufficient to convey the meaning of ""consciousness of pollution"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",85,85,"[{""text"": ""प्रवासात"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""गुदमरवून"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""प्रवासात"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""गुदमरवून"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""प्रवासात""**: While grammatically correct, ""प्रवासात""  (in his travels) might be a slightly less natural way to express ""traffickings"" in this context. A more idiomatic Marathi phrase might be closer to ""दैनंदिन जीवनात"" (in his daily life).
+
+* **""गुदमरवून""**:  ""गुदमरवून"" (suffocating) is a strong word choice. While it conveys the meaning, a slightly softer word like ""बाधित"" (hampered) or ""अडचणी निर्माण करणारा"" (creating problems) might be more appropriate for a general description of pollution's impact. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",70.0,70.0,85,85,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""त्याचे दैनिक ट्रॅफिकमध्ये एक काहेरेन निवासी अक्सर प्रदूषणाच्या प्रदूषणाची जागरूकता मिळते"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",5,5,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""त्याचे दैनिक ट्रॅफिकमध्ये एक काहेरेन निवासी अक्सर प्रदूषणाच्या प्रदूषणाची जागरूकता मिळते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+If drama implies conflict and poetry metaphor then poetic drama must imply the dramatization of metaphor!,"If drama implies conflict, and poetry metaphor, then poetic drama must imply the dramatization of metaphor!","जर नाटक संघर्ष सूचित करत असेल, आणि कविता रूपक सूचित करत असेल, तर काव्य नाटक निश्चितपणे रूपकाचे नाट्यीकरण सूचित करते!",Comma,जर नाटक संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर कविता नाटक मेटाफोराचा अर्थ आहे!,"यदि नाटक संघर्ष, आणि कविता मेटाफोराचा अर्थ आहे, तो कविता नाटक मेटाफोराचा अर्थ आहे!",70,70,95,95,70,95,0,70,70.0,70.0,"[{""text"": ""कविता नाटक मेटाफोराचा अर्थ आहे!"", ""severity"": ""major"", ""category"": ""accuracy""}, {""text"": ""संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""कविता नाटक मेटाफोराचा अर्थ आहे!"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **Major Accuracy Error:** The translation incorrectly states ""कविता नाटक मेटाफोराचा अर्थ आहे!""  The intended meaning is that *poetic drama* dramatizes metaphor, not that poetry itself is the dramatization of metaphor. 
+
+* **Minor Fluency Error:** The phrase ""संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर"" is a bit clunky and could be rephrased for smoother flow in Marathi. 
+
+
+
+Let me know if you'd like me to suggest a more accurate Marathi translation!",95,95,"[{""text"": ""निश्चितपणे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""निश्चितपणे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""निश्चितपणे""**  While grammatically correct,  ""निश्चितपणे"" (certainly) is a bit too strong and emphatic for the context. A more natural and nuanced word choice might be ""तर"" (then) or ""त्यामुळे"" (therefore). 
+
+
+
+Let me know if you'd like me to evaluate another translation!",70.0,70.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [{""text"": ""जर नाटक संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर कविता नाटक मेटाफोराचा अर्थ आहे!"", ""severity"": ""critical"", ""category"": ""accuracy""}]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""जर नाटक संघर्ष आणि कविता मेटाफोराचा अर्थ आहे तर कविता नाटक मेटाफोराचा अर्थ आहे!"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Items serve as the nodes of the knowledge network and user-defined relators serve as the links between items.,"Items serve as the nodes of the knowledge network, and user-defined relators serve as the links between items.","वस्तू ज्ञानाच्या नेटवर्कचे नोड्स म्हणून कार्य करतात, आणि वापरकर्त्याने परिभाषित केलेले रिलॅटर्स वस्तूंमधील दुवे म्हणून कार्य करतात.",Comma,आइटम ज्ञान नेटवर्कचे नोड्स म्हणून सेवा करते आणि उपयोगकर्ता-निर्धारित रिलेटर आइटमच्या बीच लिंक म्हणून सेवा करते.,"आइटम ज्ञान नेटवर्कचे नोड्स म्हणून सेवा करते, आणि उपयोगकर्ता-निर्धारित रिलेटर आइटमच्या बीच लिंक म्हणून सेवा करते.",90,90,95,95,85,95,0,70,90.0,90.0,"[{""text"": ""उपयोगकर्ता-निर्धारित रिलेटर"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""आणि"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""उपयोगकर्ता-निर्धारित रिलेटर"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""आणि"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""उपयोगकर्ता-निर्धारित रिलेटर""**: While technically correct, ""user-defined relators"" could be expressed more naturally in Marathi.  A smoother option might be ""उपयोगकर्ता-निर्दिष्ट रिलेटर"" or ""उपयोगकर्ता-निर्मित रिलेटर"".
+
+* **""आणि""**:  The use of ""आणि"" (and) feels a bit abrupt. A more flowing transition could be used, such as ""तथा"" or ""जसे की"". 
+
+
+
+Let me know if you'd like me to explore alternative Marathi phrasing for these points!",95,95,"[{""text"": ""नोड्स"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""रिलॅटर्स"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""नोड्स"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""रिलॅटर्स"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""नोड्स"" and ""रिलॅटर्स"":** While the Marathi translation accurately conveys the meaning,  ""नोड्स"" and ""रिलॅटर्स"" are technical terms that might not be immediately understood by a general Marathi audience. More common, everyday Marathi words could be used for better clarity. 
+
+
+
+Let me know if you'd like me to suggest alternative Marathi words for these terms!",90.0,90.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""आइटम ज्ञान नेटवर्कचे नोड्स म्हणून सेवा करते आणि उपयोगकर्ता-निर्धारित रिलेटर आइटमच्या बीच लिंक म्हणून सेवा करते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""आइटम ज्ञान नेटवर्कचे नोड्स म्हणून सेवा करते आणि उपयोगकर्ता-निर्धारित रिलेटर आइटमच्या बीच लिंक म्हणून सेवा करते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+A translator of technical texts often has to handle large amounts of information and needs to ensure that it is stored in an easily retrievable form.,"A translator of technical texts often has to handle large amounts of information, and needs to ensure that it is stored in an easily retrievable form.",तांत्रिक ग्रंथांच्या अनुवादकाला अनेकदा मोठ्या प्रमाणात माहिती हाताळावी लागते आणि ती सहज उपलब्ध होईल अशा स्वरूपात साठवली जाईल याची खात्री करावी लागते.,Comma,"एक टेक्निकल टेक्स्टचा अनुवादक अक्सर मोठ्या प्रमाणात माहिती संभालण्याची गरज आहे आणि त्यांना सुनिश्चित करण्याची गरज आहे की, ते आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये संग्रहीत आहे.","एक टेक्निकल टेक्स्टचा अनुवादक अक्सर मोठ्या प्रमाणात माहिती संभालण्याची गरज आहे, आणि त्यांना सुनिश्चित करण्याची गरज आहे की, ते आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये संग्रहीत आहे.",90,90,95,95,90,95,0,80,90.0,90.0,"[{""text"": ""आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये""**  This phrase is a bit awkward and could be rephrased for better fluency. A more natural way to express this might be ""आसानीने पुनर्प्राप्त करण्यायोग्य स्वरूपात"" or ""प्राप्त करण्यास सोपे स्वरूपात"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""तांत्रिक ग्रंथांच्या"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""अनेकदा"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""तांत्रिक ग्रंथांच्या"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""अनेकदा"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""तांत्रिक ग्रंथांच्या""**: While technically correct,  ""तांत्रिक ग्रंथांच्या"" sounds a bit formal and could be simplified to ""तंत्रज्ञानाच्या"" for better fluency.
+* **""अनेकदा""**:  This word implies ""often"" but could be replaced with a more precise term like ""सर्वात वेळा"" (most of the time) or ""नियमितपणे"" (regularly) for better accuracy. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",90.0,90.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""एक टेक्निकल टेक्स्टचा अनुवादक अक्सर मोठ्या प्रमाणात माहिती संभालण्याची गरज आहे आणि त्यांना सुनिश्चित करण्याची गरज आहे की, ते आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये संग्रहीत आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""एक टेक्निकल टेक्स्टचा अनुवादक अक्सर मोठ्या प्रमाणात माहिती संभालण्याची गरज आहे आणि त्यांना सुनिश्चित करण्याची गरज आहे की, ते आसानीपूर्वक पुनरावृत्ती योग्य आकारमध्ये संग्रहीत आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+The calculator executed the functions that had been selected and displayed the results on the top half of the screen.,"The calculator executed the functions that had been selected, and displayed the results on the top half of the screen.",कॅल्क्युलेटरने निवडलेली कार्ये पार पाडली आणि परिणाम स्क्रीनच्या वरच्या अर्ध्या भागावर प्रदर्शित केले.,Comma,कॅल्युलेटर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा.,कॅलकुलर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा.,0,0,95,95,0,95,0,0,0.0,0.0,"[{""text"": ""कॅल्युलेटर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा"", ""severity"": ""critical"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कॅल्युलेटर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",95,95,"[{""text"": ""पार पाडली"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""पार पाडली"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""पार पाडली""**  while grammatically correct, sounds a bit awkward in this context. A more natural phrasing might be ""कार्ये पूर्ण केली"" or ""कार्ये केली"". 
+
+
+Let me know if you'd like me to evaluate another translation!",0.0,0.0,95,95,0.0,0.0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कॅल्युलेटर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कॅल्युलेटर चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा चुनिंदा"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"There are many disturbing factors fatigue, poor eye-sight, poor reading ability, anxiety or undue caution, distractibility, and inadequate motivation.","There are many disturbing factors: fatigue, poor eye-sight, poor reading ability, anxiety or undue caution, distractibility, and inadequate motivation.","विचलित करणारे अनेक घटक आहेत: थकवा, खराब दृष्टी, खराब वाचन क्षमता, चिंता किंवा अवाजवी सावधगिरी, विचलितता आणि अपुरी प्रेरणा.",Colon,"थकान, खराब आंख दृष्टि, खराब वाचने क्षमता, चिंता किंवा अनावश्यक सावधानी, विश्रामशीलता, आणि अपर्याप्त प्रेरणा अनेक कारक आहेत.","अनेक त्रासदायक कारक आहेत: थकान, खराब आंख दृष्टि, खराब वाचने क्षमता, चिंता किंवा अनावश्यक सावधानी, विश्रामशीलता, आणि अपर्याप्त प्रेरणा.",85,85,95,95,90,95,0,80,85.0,85.0,"[{""text"": ""विश्रामशीलता"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""आपर्याप्त प्रेरणा"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""विश्रामशीलता"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""आपर्याप्त प्रेरणा"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""विश्रामशीलता""**  is not the most accurate translation for ""distractibility"". A better word would be ""ध्यान केंद्रित नसणे"" or ""विचलित होणे"". 
+* **""आपर्याप्त प्रेरणा""**  is a bit formal and literal. A more natural phrasing might be ""कमी उत्साह"" or ""असंतोष"". 
+
+
+
+The overall translation is good, capturing the meaning accurately. The errors are minor and mainly related to stylistic choices and finding the most natural Marathi equivalents for some of the terms.",95,95,"[{""text"": ""विचलित करणारे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""विचलित करणारे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""विचलित करणारे""**  While technically correct, ""disturbing"" might be a stronger word choice in this context. A more nuanced Marathi word like ""चिंताजनक"" (anxiety-inducing) or ""अशांत"" (unsettling) might be more appropriate. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",90.0,90.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""थकान, खराब आंख दृष्टि, खराब वाचने क्षमता, चिंता किंवा अनावश्यक सावधानी, विश्रामशीलता, आणि अपर्याप्त प्रेरणा अनेक कारक आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""थकान, खराब आंख दृष्टि, खराब वाचने क्षमता, चिंता किंवा अनावश्यक सावधानी, विश्रामशीलता, आणि अपर्याप्त प्रेरणा अनेक कारक आहेत"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation appears to be a list of symptoms or factors related to fatigue or lack of motivation. However, since the English source is empty, the translation is not an accurate representation of anything.  It's missing the context of what these factors are related to."
+"These are the components required motor brushes, bearings, and wiring.","These are the components required: motor brushes, bearings, and wiring.","आवश्यक असलेले घटक खालीलप्रमाणे आहेत: मोटार ब्रशेस, बेअरिंग्ज आणि वायरिंग.",Colon,"हे आवश्यक घटक मोटर ब्रश, लेजर आणि तार आहेत.","हे आवश्यक घटक आहेत: मोटर ब्रश, लेजर आणि तार.",70,70,95,95,60,95,0,70,70.0,70.0,"[{""text"": ""लेजर"", ""severity"": ""major"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""लेजर"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+```",90,90,"[{""text"": ""बेअरिंग्ज"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""वायरिंग"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""बेअरिंग्ज"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""वायरिंग"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""बेअरिंग्ज"" and ""वायरिंग""**: While understandable,  more precise Marathi terms for ""bearings"" and ""wiring"" would be more appropriate in a technical context.  For example:
+    * Bearings: ""पाल्या"" or ""रोटर बियरिंग्स""
+    * Wiring: ""व्हेयरिंग"" or ""इलेक्ट्रिकल वायरिंग"" 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",70.0,70.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""हे आवश्यक घटक मोटर ब्रश, लेजर आणि तार आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""हे आवश्यक घटक मोटर ब्रश, लेजर आणि तार आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation provides a list of components (""motor brush, laser, and wire"") but lacks context.  Since the English source is empty, there's no way to determine if these components are relevant or if the translation accurately reflects any intended meaning. 
+
+The translation itself is grammatically correct in Marathi, but its meaning is incomplete and potentially misleading without the original English context."
+"When a source of sound is operating in a room or other enclosure, the sound pressure in the room consists of two components direct sound and reverberant sound.","When a source of sound is operating in a room or other enclosure, the sound pressure in the room consists of two components: direct sound and reverberant sound.","जेव्हा ध्वनीचा स्रोत एखाद्या खोलीत किंवा इतर बंद जागेत कार्यरत असतो, तेव्हा खोलीतील ध्वनी दाबामध्ये दोन घटक असतात: थेट ध्वनी आणि निनादी ध्वनी.",Colon,"जब एक ध्वनि स्रोत एक खोलीत किंवा इतर कवरेजमध्ये काम करतो, तो ध्वनि दबाव खोलीत दोन्ही घटक प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे.","जब एक ध्वनि स्रोत एक खोलीत किंवा इतर कवरेजमध्ये काम करतो, तो ध्वनि दबाव खोलीत दोन घटक आहेत: प्रत्यक्ष ध्वनि आणि पुनरावृत्ती ध्वनि.",90,90,95,95,90,95,0,80,85.0,85.0,"[{""text"": ""कवरेजमध्ये"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""कवरेजमध्ये"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""कवरेजमध्ये""**:  While understandable, ""कवरेज"" (coverage) isn't the most precise term in this context. A better choice would be ""संलग्नता"" (enclosure) or ""अलंकार"" (chamber).
+
+* **""प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे""**: This phrase is grammatically correct but sounds a bit awkward. A more natural phrasing would be ""प्रत्यक्ष ध्वनि आणि रिवर्बेरंट ध्वनि असते"" (consists of direct sound and reverberant sound). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""निनादी ध्वनी"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""निनादी ध्वनी"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""निनादी ध्वनी""**  While understandable, a more precise term for ""reverberant sound"" in acoustics would be ""प्रतिध्वनी"" or ""उलट ध्वनी"".  ""निनादी""  has a broader meaning and could be interpreted as ""echoing"" or ""resonating"" which isn't quite the same. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",85.0,85.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""जब एक ध्वनि स्रोत एक खोलीत किंवा इतर कवरेजमध्ये काम करतो, तो ध्वनि दबाव खोलीत दोन्ही घटक प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""जब एक ध्वनि स्रोत एक खोलीत किंवा इतर कवरेजमध्ये काम करतो"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""तो ध्वनि दबाव खोलीत दोन्ही घटक प्रत्यक्ष ध्वनि आणि रिवर्बेंट ध्वनि आहे"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation seems to be attempting to describe the concept of sound waves and reverberation in a room. However, the phrasing is awkward and grammatically incorrect. 
+
+* **Accuracy:** The translation doesn't accurately reflect the meaning of an empty English source. It introduces concepts of sound sources, sound pressure, and reverberation without any context. 
+* **Fluency:** The sentence structure is clunky and unnatural. 
+
+The translation needs significant revision to be accurate and fluent."
+The crucial words in the specification are the signals must be routed internally.,The crucial words in the specification are ‘the signals must be routed internally’.,तपशीलातील महत्त्वाचे शब्द आहेत: ‘सिग्नल अंतर्गत मार्गाने पाठवले जाणे आवश्यक आहे’.,Quotes,वर्णनातील मुख्य शब्द हे संकेत आंतरिकपणे रूट केले पाहिजे.,वर्णनातील मुख्य शब्द ‘आदेशातील संकेत आंतरिक रूट करावे लागेल’.,95,95,95,95,95,95,0,70,90.0,90.0,"[{""text"": ""रूट केले पाहिजे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""रूट केले पाहिजे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""रूट केले पाहिजे""**  While grammatically correct, it sounds a bit awkward in this context. A more natural phrasing might be ""रूट केले पाहिजेत"" or ""रूट करावे लागेल"". 
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""‘सिग्नल अंतर्गत मार्गाने पाठवले जाणे आवश्यक आहे’"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""‘सिग्नल अंतर्गत मार्गाने पाठवले जाणे आवश्यक आहे’"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""‘सिग्नल अंतर्गत मार्गाने पाठवले जाणे आवश्यक आहे’""** - While the meaning is conveyed accurately, the use of single quotes around ""सिग्नल अंतर्गत मार्गाने पाठवले जाणे""  feels a bit awkward in Marathi. It's more common to use double quotes or simply integrate the phrase naturally into the sentence without any quotation marks. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90.0,90.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""वर्णनातील मुख्य शब्द हे संकेत आंतरिकपणे रूट केले पाहिजे"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""वर्णनातील मुख्य शब्द हे संकेत आंतरिकपणे रूट केले पाहिजे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Would you please supply a list of the correct settings for the ABC,Would you please supply a list of the correct settings for the ABC?,कृपया 'एबीसी' साठी योग्य सेटिंग्जची एक यादी पुरवाल का?,Question Mark,कृपया ABCसाठी सही व्यवस्थांची एक सूची प्रदान करा.,तुम्ही ABCसाठी सही सेटिंग्स लिस्ट देऊ शकता का?,95,95,95,95,95,95,0,90,95.0,95.0,[],"```json
+{
+  ""overall_score"": 95,
+  ""errors"": []
+}
+```",95,95,"[{""text"": ""सेटिंग्जची"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""सेटिंग्जची"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",95.0,95.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""कृपया ABCसाठी सही व्यवस्थांची एक सूची प्रदान करा."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",70,70,"```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""ABCसाठी"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 70 
+
+The translation attempts to address a request for a list of appropriate arrangements for something. However, the lack of context from the English source makes it difficult to assess the accuracy of the translation. 
+
+* **Error:**
+
+    * **""ABCसाठी""**:  The use of ""ABC"" is likely a placeholder for something specific that was missing from the English source.  Without knowing what ""ABC"" refers to, the translation feels incomplete and potentially inaccurate. 
+
+
+Let me know if you have another translation pair you'd like me to evaluate!"
+Set BATTERY B switch to OFF set BATTERY C switch to ON.,Set BATTERY B switch to OFF; set BATTERY C switch to ON.,बॅटरी 'बी' चा स्विच 'ऑफ' करा; बॅटरी 'सी' चा स्विच 'ऑन' करा.,Semi Colon,सेट बैटरी बी स्विच करुन बंद करुन सेट बैटरी सी स्विच करुन ऑन करुन.,बॅटरी B बंद करा; बॅटरी C बंद करा.,80,80,95,95,70,95,10,20,70.0,70.0,"[{""text"": ""करुन बंद करुन"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""करुन ऑन करुन"", ""severity"": ""major"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""करुन बंद करुन"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""करुन ऑन करुन"", ""severity"": ""major"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** The translation conveys the general meaning of the English sentence. However, the phrasing is awkward and repetitive. 
+
+* **Errors:**
+    *  ""करुन बंद करुन"" and ""करुन ऑन करुन"" are redundant and unnatural in Marathi. A more natural way to express this would be something like ""बंद करा"" and ""चालू करा"". 
+
+
+
+Let me know if you'd like me to provide a more polished Marathi translation!",95,95,[],"```json
+{
+  ""overall_score"": 95,
+  ""errors"": []
+}
+```",70.0,70.0,100,100,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""सेट बैटरी बी स्विच करुन बंद करुन सेट बैटरी सी स्विच करुन ऑन करुन"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi translation does not make sense in the context of the English source. It appears to be a jumbled set of instructions related to switching something on and off, but it doesn't relate to ""settings"" or ""ABC"" in any meaningful way.",20,20,"```json
+{
+  ""overall_score"": 20,
+  ""errors"": [
+    {""text"": ""सेट बैटरी बी स्विच करुन बंद करुन"", ""severity"": ""critical"", ""category"": ""accuracy""},
+    {""text"": ""सेट बैटरी सी स्विच करुन ऑन करुन"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation appears to be a nonsensical string of words related to ""set"", ""battery"", and ""switch"". It doesn't convey any clear meaning or relate to an empty English source.  The repetition of phrases and the lack of context indicate a fundamental breakdown in understanding the source material."
+"What we see, we believe what we hear, we register","What we see, we believe; what we hear, we register","जे पाहतो, त्यावर विश्वास ठेवतो; जे ऐकतो, त्याची नोंद घेतो.",Semi Colon,"आपण काय बघतो, आपण काय ऐकतो, आपण काय बघतो, आपण काय ऐकतो, आपण काय ऐकतो","जे आपण बघतो, ते आपण विश्वास करतो; जे आपण ऐकतो, ते आपण रिकॉर्ड करतो",20,20,85,85,20,95,0,20,50.0,50.0,"[{""text"": ""आपण काय बघतो, आपण काय ऐकतो, आपण काय बघतो, आपण काय ऐकतो, आपण काय ऐकतो"", ""severity"": ""critical"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""आपण काय बघतो, आपण काय ऐकतो, आपण काय बघतो, आपण काय ऐकतो, आपण काय ऐकतो"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi translation is repetitive and doesn't accurately reflect the meaning of the English source. It seems to be a simple repetition of the phrases ""आपण काय बघतो"" (What we see) and ""आपण काय ऐकतो"" (What we hear) without capturing the intended logical connection between them.",85,85,"[{""text"": ""त्यावर विश्वास ठेवतो"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""त्याची नोंद घेतो"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""त्यावर विश्वास ठेवतो"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""त्याची नोंद घेतो"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""त्यावर विश्वास ठेवतो""**: While grammatically correct,  ""विश्वास ठेवतो""  implies a more active and conscious decision to believe. A more natural translation might be ""त्यात विश्वास ठेवतो"" (believe in it) or ""त्याला मानतो"" (accept it as true).
+
+* **""त्याची नोंद घेतो""**:  This translates to ""takes note of it.""  A more natural way to express ""register"" in this context might be ""लक्षात ठेवतो"" (remembers) or ""समजतो"" (understands). 
+
+
+
+The translation captures the general meaning of the English sentence, but these minor stylistic choices could be improved for a more natural flow and accuracy.",50.0,50.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""आपण काय बघतो, आपण काय ऐकतो, आपण काय बघतो, आपण काय ऐकतो, आपण काय ऐकतो"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",20,20,"```json
+{
+  ""overall_score"": 20,
+  ""errors"": [
+    {""text"": ""आपण काय बघतो, आपण काय ऐकतो, आपण काय बघतो, आपण काय ऐकतो, आपण काय ऐकतो"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"However oxidative stress occurs when the balance is disturbed, through an increase in reactive oxygen species","However, oxidative stress occurs when the balance is disturbed, through an increase in reactive oxygen species.","तथापि, जेव्हा समतोल बिघडतो, तेव्हा प्रतिक्रियाशील ऑक्सिजन प्रजातींमध्ये वाढ झाल्यामुळे ऑक्सिडेटिव्ह ताण होतो.",Comma,"पण ऑक्साइडेटिव त्रास घडतो जेव्हा संतुलन विघटित आहे, तर प्रतिक्रियाशील ऑक्सीजन प्रजांमध्ये वाढते.","पण, ऑक्साइडेटिव त्रास घडतो, जब संतुलन अस्थिर होतो, कारण प्रतिक्रियाशील ऑक्सीजन प्रकार वाढते.",95,95,95,95,95,95,0,70,90.0,90.0,"[{""text"": ""प्रतिक्रियाशील ऑक्सीजन प्रजांमध्ये वाढते"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""प्रतिक्रियाशील ऑक्सीजन प्रजांमध्ये वाढते"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""प्रतिक्रियाशील ऑक्सीजन प्रजांमध्ये वाढते""**  While grammatically correct, it sounds a bit awkward. A more natural phrasing in Marathi would be something like ""प्रतिक्रियाशील ऑक्सीजन प्रजांची संख्या वाढते"" or ""प्रतिक्रियाशील ऑक्सीजन प्रजांचा वाढ होतो"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""प्रतिक्रियाशील ऑक्सिजन प्रजातींमध्ये वाढ झाल्यामुळे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""प्रतिक्रियाशील ऑक्सिजन प्रजातींमध्ये वाढ झाल्यामुळे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the minor error:**
+
+* **""प्रतिक्रियाशील ऑक्सिजन प्रजातींमध्ये वाढ झाल्यामुळे""**  While grammatically correct, this phrase is a bit wordy and could be made more concise. A more natural phrasing might be ""प्रतिक्रियाशील ऑक्सिजन प्रजातींच्या वाढीमुळे"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90.0,90.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""पण ऑक्साइडेटिव त्रास घडतो जेव्हा संतुलन विघटित आहे, तर प्रतिक्रियाशील ऑक्सीजन प्रजांमध्ये वाढते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""पण"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""ऑक्साइडेटिव त्रास"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""प्रजांमध्ये"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""पण"" (But):**  This word seems out of place and suggests a contrast that isn't present in the empty English source. It disrupts the flow.
+* **""ऑक्साइडेटिव त्रास"" (Oxidative stress):** While technically correct, it's a rather formal and technical term. A more natural phrasing might be needed depending on the context.
+* **""प्रजांमध्ये"" (in species):** This phrase is grammatically correct but sounds a bit awkward. A more natural phrasing might be needed depending on the intended audience and context. 
+
+
+
+The translation appears to be attempting to address a topic related to oxidative stress, but the lack of an English source makes it difficult to assess the accuracy and completeness of the information."
+Should any burner fail to ignite its respective section will revert to 'purge' and in this way the system ensures safe removal of unburned fuel,"Should any burner fail to ignite, its respective section will revert to 'purge', and in this way the system ensures safe removal of unburned fuel","जर कोणताही बर्नर पेटला नाही, तर त्याचा संबंधित विभाग 'पर्ज' वर परत जाईल आणि अशा प्रकारे प्रणाली न जळलेल्या इंधनाची सुरक्षित विल्हेवाट सुनिश्चित करते.",Comma,कोणत्याही जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर तो 'शुद्ध' करणार आहे आणि यामुळे सिस्टम अनगिनत ईंधनचे सुरक्षित काढणे सुनिश्चित करतो.,"कोणत्याही जळणाला जळू शकत नाही तर, त्याचे संबंधित भाग 'शुद्ध' बनवणार आहे, आणि यामुळे सिस्टम अशुद्ध ईंधन सुरक्षित काढण्यास सुनिश्चित करतो.",60,60,95,95,70,95,10,70,60.0,60.0,"[{""text"": ""जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""अनगिनत"", ""severity"": ""critical"", ""category"": ""terminology""}, {""text"": ""सुरक्षित काढणे"", ""severity"": ""major"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 60,
+  ""errors"": [
+    {""text"": ""जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""अनगिनत"", ""severity"": ""critical"", ""category"": ""terminology""},
+    {""text"": ""सुरक्षित काढणे"", ""severity"": ""major"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर""**: This phrase is grammatically awkward and doesn't flow naturally. A better translation might be something like ""जर कोणत्याही जळक्याला त्याच्या संबंधित भागात आग लागू नये तर"".
+* **""अनगिनत""**: This word means ""countless"" or ""infinite"" and doesn't make sense in the context of fuel removal. The intended word is likely ""अनबर्न"" (unburned).
+* **""सुरक्षित काढणे""**: While not grammatically incorrect, ""सुरक्षित काढणे"" sounds a bit clunky. A more natural phrasing might be ""सुरक्षितपणे काढणे"" or ""सुरक्षितपणे निष्कासन"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""पेटला नाही"", ""severity"": ""minor"", ""category"": ""fluency""}, {""text"": ""त्याचा संबंधित विभाग"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""पेटला नाही"", ""severity"": ""minor"", ""category"": ""fluency""},
+    {""text"": ""त्याचा संबंधित विभाग"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""पेटला नाही""**: While grammatically correct, a more natural phrasing in Marathi would be ""ज्वलन करू शकला नाही"" or ""ज्वलन होऊ शकला नाही"". 
+* **""त्याचा संबंधित विभाग""**: This phrase is a bit wordy. A more concise and natural way to express this would be ""त्या बर्नरचा विभाग"" or simply ""त्या विभाग"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",70.0,70.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""कोणत्याही जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर तो 'शुद्ध' करणार आहे आणि यामुळे सिस्टम अनगिनत ईंधनचे सुरक्षित काढणे सुनिश्चित करतो."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""कोणत्याही जळक्याला त्याचे संबंधित भाग जळू शकत नाही तर तो 'शुद्ध' करणार आहे आणि यामुळे सिस्टम अनगिनत ईंधनचे सुरक्षित काढणे सुनिश्चित करतो."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"At present rates of return giving a net profit of only 7% are widespread in the industry, indicating increased competition and tighter profit margins.","At present, rates of return giving a net profit of only 7% are widespread in the industry, indicating increased competition and tighter profit margins.","सध्या उद्योगात केवळ ७% निव्वळ नफा देणारे परताव्याचे दर सर्वत्र पसरलेले आहेत, ज्यामुळे वाढलेली स्पर्धा आणि नफ्याचे घट्ट मार्जिन दिसून येते.",Comma,"आता फक्त 7% साठी शुद्ध लाभ देणाऱ्या रिटर्न दर उद्योगमध्ये व्यापक आहेत, यामुळे प्रतिस्पर्धा वाढली आहे आणि लाभ मार्जिन मजबूत आहेत.","वर्तमानत, 7% शुद्ध लाभ देणाऱ्या रिटर्न दर उद्योगमध्ये व्यापक आहेत, जो प्रतिस्पर्धाची वृद्धि आणि मजबूत लाभ मार्जिन प्रदर्शित करतात.",85,85,95,95,85,95,0,85,85.0,85.0,"[{""text"": ""मजबूत आहेत"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""7% साठी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""मजबूत आहेत"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""7% साठी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""मजबूत आहेत"" (are strong):**  While grammatically correct, ""मजबूत"" (strong) doesn't accurately convey the meaning of ""tighter"" in the context of profit margins. A better translation would be something like ""सख्त"" (tight) or ""कमी"" (reduced).
+
+* **""7% साठी"" (for 7%):**  The phrase ""for 7%"" sounds a bit awkward in Marathi. A more natural phrasing would be ""7% देणाऱ्या"" (giving 7%). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""निव्वळ"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""निव्वळ"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""निव्वळ""**  While technically correct, ""net"" is often translated as ""ग्रोस"" or ""खुल्या"" in Marathi business contexts. ""निव्वळ"" usually refers to something pure or clean. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",85.0,85.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""आता फक्त 7% साठी शुद्ध लाभ देणाऱ्या रिटर्न दर उद्योगमध्ये व्यापक आहेत, यामुळे प्रतिस्पर्धा वाढली आहे आणि लाभ मार्जिन मजबूत आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""आता फक्त 7% साठी शुद्ध लाभ देणाऱ्या रिटर्न दर उद्योगमध्ये व्यापक आहेत, यामुळे प्रतिस्पर्धा वाढली आहे आणि लाभ मार्जिन मजबूत आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"He draws an analogy between this and the learning process of a new-born child as it develops into maturity and quotes Freud: ""Where id was, there ego shall be.""","He draws an analogy between this and the learning process of a new-born child as it develops into maturity, and quotes Freud: ""Where id was, there ego shall be.""","तो याची तुलना नवजात बालक प्रौढत्वाकडे विकसित होत असतानाच्या अध्ययन प्रक्रियेशी करतो आणि फ्रॉइडचे उद्धृत करतो: ""जिथे इड होते, तिथे इगो असेल.""",Comma,"त्याने एका नवजात मुलाच्या शिक्षणाची प्रक्रिया आणि त्याने परिपक्वतामध्ये विकसित करण्याची तुलना केली आणि फ्रॉयडचा उद्धरण केला: ""जहां आईड होता, तो अहंकार होता.""","त्याने हे आणि नवजात मुलाच्या शिक्षणाच्या प्रगतीच्या बीच एक अनुकरण काढला आणि फ्रॉयड म्हणतो: ""जहां आईड होता, तो अहंकार होता.""",85,85,95,95,85,95,0,70,85.0,85.0,"[{""text"": ""आईड"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""अहंकार"", ""severity"": ""major"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""आईड"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""अहंकार"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""आईड"" and ""अहंकार"":**  The Marathi translation uses ""आईड"" and ""अहंकार"" which are not the accurate Marathi translations for ""id"" and ""ego"" in the context of Freudian psychology.  The correct terms would be ""आइड"" and ""अहंकार"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",90,90,"[{""text"": ""प्रौढत्वाकडे"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""अध्ययन"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""प्रौढत्वाकडे"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""अध्ययन"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""प्रौढत्वाकडे""**: While grammatically correct, ""प्रौढत्वाकडे""  sounds a bit formal and stiff. A more natural phrasing might be ""वयस्कत्वाकडे"" or ""वयस्कर होत असताना"".
+* **""अध्ययन""**:  ""अध्ययन"" usually refers to the act of studying. In this context, ""शिक्षण"" or ""सभ्यता"" would be more appropriate to convey the learning process of a child. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",85.0,85.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""त्याने एका नवजात मुलाच्या शिक्षणाची प्रक्रिया आणि त्याने परिपक्वतामध्ये विकसित करण्याची तुलना केली आणि फ्रॉयडचा उद्धरण केला: \""जहां आईड होता, तो अहंकार होता."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""त्याने एका नवजात मुलाच्या शिक्षणाची प्रक्रिया आणि त्याने परिपक्वतामध्ये विकसित करण्याची तुलना केली"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""फ्रॉयडचा उद्धरण केला: \""जहां आईड होता, तो अहंकार होता."", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 50 because the Marathi text seems to be attempting to discuss a topic related to child development and Freud's theories, but the connection to an empty English source is unclear. 
+
+* **Errors:**
+    * **""त्याने एका नवजात मुलाच्या शिक्षणाची प्रक्रिया आणि त्याने परिपक्वतामध्ये विकसित करण्याची तुलना केली""**: This phrase is grammatically correct but lacks context. Without knowing the English source, it's impossible to determine if it accurately reflects the intended meaning. It's unclear who ""त्याने"" refers to and what specific comparison is being made.
+    * **""फ्रॉयडचा उद्धरण केला: \""जहां आईड होता, तो अहंकार होता.""**: This part seems to be quoting Freud, but the quote itself is inaccurate. The correct quote is ""Where id was, there ego shall be."" The Marathi translation is a literal but incorrect rendering. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!"
+"Unfortunately though incorrect predictions were made about both negative and positive experiments, leading to doubts about the reliability of the underlying model.","Unfortunately though, incorrect predictions were made about both negative and positive experiments, leading to doubts about the reliability of the underlying model.","तरीही दुर्दैवाने, नकारात्मक आणि सकारात्मक अशा दोन्ही प्रयोगांबद्दल चुकीचे अंदाज वर्तवले गेले, ज्यामुळे मूळ मॉडेलच्या विश्वसनीयतेबद्दल शंका निर्माण झाल्या.",Comma,"दुर्भाग्यवश, नकारात्मक आणि सकारात्मक अनुभवाबद्दल चुकीचे पूर्वानुमान केले होते, ज्यामुळे आधारित मॉडेलच्या विश्वसनीयतावर संदेह झाले.","दुर्भाग्यवश, नकारात्मक आणि सकारात्मक प्रयोगेवर चुकीचे पूर्वानुमान केले गेले, ज्यामुळे आधारित मॉडेलच्या विश्वसनीयतावर संदेह झाले.",95,95,95,95,95,95,0,90,90.0,90.0,"[{""text"": ""अनुभवाबद्दल"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""ज्यामुळे"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""अनुभवाबद्दल"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""ज्यामुळे"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""अनुभवाबद्दल""**: While grammatically correct, ""अनुभव"" (experience) might be too general in this context.  ""प्रयोग"" (experiment) would be a more precise and natural choice.
+* **""ज्यामुळे""**: This phrase, while understandable, could be rephrased for smoother flow.  Something like ""कारण"" or ""त्यामुळे"" might be more idiomatic. 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",90,90,"[{""text"": ""अंदाज"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""मॉडेलच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""अंदाज"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""मॉडेलच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""अंदाज""**: While ""अंदाज"" (meaning ""guess"" or ""estimation"") is understandable in the context, a more precise term like ""अनुमान"" (prediction) would be more accurate in a technical discussion about model reliability.
+* **""मॉडेलच्या""**:  The use of ""मॉडेलच्या"" (belonging to the model)  sounds slightly awkward. A smoother phrasing might be ""मॉडेलची"" (of the model) or simply ""मॉडेल"" (model). 
+
+
+
+Let me know if you'd like me to evaluate another translation!",90.0,90.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""दुर्भाग्यवश, नकारात्मक आणि सकारात्मक अनुभवाबद्दल चुकीचे पूर्वानुमान केले होते, ज्यामुळे आधारित मॉडेलच्या विश्वसनीयतावर संदेह झाले."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""दुर्भाग्यवश, नकारात्मक आणि सकारात्मक अनुभवाबद्दल चुकीचे पूर्वानुमान केले होते, ज्यामुळे आधारित मॉडेलच्या विश्वसनीयतावर संदेह झाले."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Reject the applicant using procedure XYZ to ensure compliance with standard evaluation protocols.,"Reject the applicant, using procedure XYZ to ensure compliance with standard evaluation protocols.",मानक मूल्यांकन नियमांचे पालन सुनिश्चित करण्यासाठी 'XYZ' कार्यपद्धतीचा वापर करून अर्जदाराला नाकारा.,Comma,आवेदक XYZ प्रक्रिया वापरून मानक मूल्यांकन प्रोटोकॉलच्या अनुपालन सुनिश्चित करण्यासाठी अस्वीकार.,"आवेदक अस्वीकार, XYZ प्रक्रिया वापरून मानक मूल्यांकन प्रोटोकॉलच्या अनुपालन सुनिश्चित करण्यासाठी.",95,95,95,95,95,95,20,60,90.0,90.0,"[{""text"": ""मानक मूल्यांकन प्रोटोकॉलच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""मानक मूल्यांकन प्रोटोकॉलच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""मानक मूल्यांकन प्रोटोकॉलच्या""** - While grammatically correct, this phrase is a bit verbose. A more natural and concise way to express this in Marathi might be ""मूल्यांकन प्रोटोकॉलच्या"". 
+
+
+Let me know if you'd like me to evaluate any other translations!",95,95,[],"```json
+{
+  ""overall_score"": 95,
+  ""errors"": []
+}
+```",90.0,90.0,95,95,20.0,20.0,"```json
+{
+  ""overall_score"": 20,
+  ""errors"": [
+    {""text"": ""आवेदक XYZ प्रक्रिया वापरून मानक मूल्यांकन प्रोटोकॉलच्या अनुपालन सुनिश्चित करण्यासाठी अस्वीकार"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi translation is fundamentally incorrect and unrelated to the English source.",5,5,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""आवेदक XYZ प्रक्रिया वापरून मानक मूल्यांकन प्रोटोकॉलच्या अनुपालन सुनिश्चित करण्यासाठी अस्वीकार."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+It represents an early quantifiable hyperplastic response of the tissue to injury.,"It represents an early, quantifiable, hyperplastic response of the tissue to injury.","ते दुखापतीनंतर ऊतीचा लवकरचा, मोजता येण्याजोगा, हायपरप्लास्टिक प्रतिसाद दर्शविते.",Comma,हे तंत्रज्ञानाच्या चोट्यावर तंत्रज्ञानाच्या हायपरप्लास्टिक प्रतिक्रिया देतात.,"ते वसाच्या चोट्यावर प्रारंभिक, मात्रात्मक, हायपरप्लास्टिक प्रतिक्रिया देतात.",30,30,90,90,30,90,20,0,30.0,30.0,"[{""text"": ""तंत्रज्ञानाच्या"", ""severity"": ""critical"", ""category"": ""accuracy""}, {""text"": ""तंत्रज्ञानाच्या"", ""severity"": ""critical"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 30,
+  ""errors"": [
+    {""text"": ""तंत्रज्ञानाच्या"", ""severity"": ""critical"", ""category"": ""accuracy""},
+    {""text"": ""तंत्रज्ञानाच्या"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The translation uses the word ""तंत्रज्ञानाच्या"" (which means ""of technology"") inappropriately, making the meaning nonsensical.",90,90,"[{""text"": ""लवकरचा"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""मोजता येण्याजोगा"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""लवकरचा"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""मोजता येण्याजोगा"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""लवकरचा""**: While grammatically correct, ""early"" could be more accurately translated as ""प्रारंभिक"" for a more formal tone. 
+* **""मोजता येण्याजोगा""**:  ""Quantifiable"" can be expressed more naturally in Marathi as ""मापनयोग्य"" or ""परिमाणित"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",30.0,30.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""हे तंत्रज्ञानाच्या चोट्यावर तंत्रज्ञानाच्या हायपरप्लास्टिक प्रतिक्रिया देतात"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""हे तंत्रज्ञानाच्या चोट्यावर तंत्रज्ञानाच्या हायपरप्लास्टिक प्रतिक्रिया देतात."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Return the XYZ to the operator following the ABC routine to verify proper functioning and safety.,"Return the XYZ to the operator, following the ABC routine to verify proper functioning and safety.",योग्य कार्यप्रणाली आणि सुरक्षितता सत्यापित करण्यासाठी 'एबीसी' नियमांचे पालन करून 'XYZ' ऑपरेटरला परत करा.,Comma,XYZ कोणाला ABC रूटीननुसार परत करा आणि चांगले काम आणि सुरक्षा सुनिश्चित करा.,"XYZ ऑपरेटरला परत करा, एबीसी रूटीनला पालन करा आणि ठीक काम करण्याचा आणि सुरक्षाचा जाहीर करा.",75,75,90,90,75,90,0,70,70.0,70.0,"[{""text"": ""चांगले काम"", ""severity"": ""major"", ""category"": ""accuracy""}, {""text"": ""सुनिश्चित करा"", ""severity"": ""major"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""चांगले काम"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""सुनिश्चित करा"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""चांगले काम""**  -  This translates to ""good work"" which doesn't accurately convey the meaning of ""verify proper functioning"". A more accurate translation would be something like ""सर्व कार्ये योग्यपणे कार्य करीत आहेत याची खात्री करा"" (ensure that all functions are working properly).
+
+* **""सुनिश्चित करा""** - While ""ensure"" is a possible translation, it doesn't fully capture the nuance of ""verify"". A more precise translation would be ""तपासा"" (verify) or ""परीक्षण करा"" (test). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""ऑपरेटरला"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""'एबीसी' नियमांचे पालन करून"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""ऑपरेटरला"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""'एबीसी' नियमांचे पालन करून"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""ऑपरेटरला""**: While grammatically correct,  ""to the operator"" could be more naturally expressed as ""ऑपरेटरला"" in this context. 
+* **""'एबीसी' नियमांचे पालन करून""**:  This phrase is a bit wordy. A more concise and natural way to express ""following the ABC routine"" might be ""एबीसी प्रक्रियेनुसार"" or ""एबीसी पद्धतीने"". 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",70.0,70.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""XYZ कोणाला ABC रूटीननुसार परत करा आणि चांगले काम आणि सुरक्षा सुनिश्चित करा."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""XYZ कोणाला"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""ABC रूटीननुसार"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""चांगले काम"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 50 because the translation seems to attempt to convey a message about assigning tasks and ensuring good work and safety, but lacks context due to the missing English source. 
+
+* **Errors:**
+    * **""XYZ कोणाला""**:  Without knowing the context of ""XYZ,"" this phrase is unclear. It needs to be replaced with a specific noun or pronoun.
+    * **""ABC रूटीननुसार""**: Similar to ""XYZ,"" ""ABC"" is undefined. This phrase needs to be replaced with a specific routine or procedure.
+    * **""चांगले काम""**: While grammatically correct, ""good work"" could be more specific depending on the context.  
+
+
+
+Let me know if you have the English source, and I can provide a more accurate evaluation!"
+Insert the new disk into the disk drive with the notch at the bottom facing the drive’s entry slot.,"Insert the new disk into the disk drive, with the notch at the bottom facing the drive’s entry slot.","नवीन डिस्क डिस्क ड्राइव्हमध्ये घाला, ज्याचा तळाशी असलेला नॉच ड्राइव्हच्या प्रवेश स्लॉटकडे तोंड करून असेल.",Comma,नवीन डिस्क ड्राइवमध्ये डाळून ड्राइवच्या प्रवेश स्लॉटच्या उपरवर नोकरी करून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळ.,"नवीन डिस्क ड्राइवमध्ये डाळून, ड्राइवच्या प्रवेश स्लॉटला सामना करणाऱ्या नॅचवर.",0,0,95,95,0,95,0,0,,,[],"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""नवीन डिस्क ड्राइवमध्ये डाळून ड्राइवच्या प्रवेश स्लॉटच्या उपरवर नोकरी करून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डा",90,90,"[{""text"": ""ड्राइव्हमध्ये"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""प्रवेश स्लॉटकडे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""ड्राइव्हमध्ये"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""प्रवेश स्लॉटकडे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""ड्राइव्हमध्ये"" and ""प्रवेश स्लॉटकडे"":** While grammatically correct, these phrases are a bit wordy and could be made more concise in natural Marathi.  For example, ""ड्राइव्हमध्ये"" could be simplified to ""ड्राइव्हमध्ये"" and ""प्रवेश स्लॉटकडे"" could be ""स्लॉटमध्ये"". 
+
+
+
+Let me know if you'd like me to provide alternative, more idiomatic Marathi phrasing!",,,90,90,,,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""नवीन डिस्क ड्राइवमध्ये डाळून ड्राइवच्या प्रवेश स्लॉटच्या उपरवर नोकरी करून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळ",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""नवीन डिस्क ड्राइवमध्ये डाळून ड्राइवच्या प्रवेश स्लॉटच्या उपरवर नोकरी करून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळून डाळ."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"Replace the fuel lines and electrical conduits, which have cracks or damaged B-nut fittings to prevent leaks and ensure safe operation.",Replace the fuel lines and electrical conduits which have cracks or damaged B-nut fittings to prevent leaks and ensure safe operation.,"ज्या इंधन लाईन्स आणि इलेक्ट्रिकल कंड्युईट्सना तडे गेले आहेत किंवा बी-नट फिटिंग्ज खराब झाली आहेत, त्यांना गळती टाळण्यासाठी आणि सुरक्षित कामकाज सुनिश्चित करण्यासाठी बदला.",Comma,"ईंधन लाइन आणि इलेक्ट्रिक ट्यूटोरियलची प्रतिस्थापित करा, जे फूट किंवा क्षतिग्रस्त बी-नट फिटिंग्स आहेत, फूट रोकण्यासाठी आणि सुरक्षित ऑपरेशन सुनिश्चित करण्यासाठी.","ईंधन लाइन आणि इलेक्ट्रिक सिंहाउसची प्रतिस्थापित करणे, ज्याला फूट किंवा क्षतिग्रस्त बी-नट फिटिंग आहेत, फूट रोकण्यासाठी आणि सुरक्षित ऑपरेशन सुनिश्चित करण्यासाठी.",60,60,90,90,60,95,0,90,70.0,70.0,"[{""text"": ""ट्यूटोरियलची"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""फूट"", ""severity"": ""major"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""ट्यूटोरियलची"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""फूट"", ""severity"": ""major"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""ट्यूटोरियलची""**:  The word ""ट्यूटोरियल"" (tutorial) is incorrect in this context. The intended word is likely ""कंडिट्स"" (conduits). 
+* **""फूट""**:  The word ""फूट"" (foot) is likely a typo and should be ""फुट"" (crack). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""तडे गेले आहेत"", ""severity"": ""minor"", ""category"": ""fluency""}, {""text"": ""बी-नट फिटिंग्ज"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""तडे गेले आहेत"", ""severity"": ""minor"", ""category"": ""fluency""},
+    {""text"": ""बी-नट फिटिंग्ज"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""तडे गेले आहेत""**: While grammatically correct, ""तडे गेले आहेत"" sounds a bit awkward in this context. A more natural phrasing would be ""खराब झाले आहेत"" or ""फुटले आहेत"". 
+* **""बी-नट फिटिंग्ज""**:  While technically correct, using the full English term ""B-nut fittings"" might be better replaced with a more common Marathi term for this type of fitting. 
+
+
+
+Let me know if you'd like me to suggest alternative Marathi phrases for these errors.",70.0,70.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""ईंधन लाइन आणि इलेक्ट्रिक ट्यूटोरियलची प्रतिस्थापित करा, जे फूट किंवा क्षतिग्रस्त बी-नट फिटिंग्स आहेत, फूट रोकण्यासाठी आणि सुरक्षित ऑपरेशन सुनिश्चित करण्यासाठी."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""ईंधन लाइन आणि इलेक्ट्रिक ट्यूटोरियलची प्रतिस्थापित करा, जे फूट किंवा क्षतिग्रस्त बी-नट फिटिंग्स आहेत, फूट रोकण्यासाठी आणि सुरक्षित ऑपरेशन सुनिश्चित करण्यासाठी."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+The processor accepts data from input devices and checks it before computing to ensure accuracy and prevent errors.,"The processor accepts data from input devices, and checks it before computing to ensure accuracy and prevent errors.",प्रोसेसर इनपुट उपकरणांकडून डेटा स्वीकारतो आणि अचूकता सुनिश्चित करण्यासाठी व त्रुटी टाळण्यासाठी तो गणनेपूर्वी तपासतो.,Comma,प्रसंस्करणक इनपुट डिवाइसपासून डेटा स्वीकारतात आणि सटीकता सुनिश्चित करण्यासाठी आणि त्रुटि रोकण्यासाठी कंप्यूटिंग करण्यापूर्वी त्याची निरीक्षण करते.,प्रसंस्करणक इनपुट डिवाइसपासून डेटा स्वीकारतो आणि सटीकता सुनिश्चित करण्यासाठी आणि त्रुटि रोकण्यासाठी कंप्यूटिंग करण्यापूर्वी त्याची निरीक्षण करते.,90,90,95,95,90,95,0,90,90.0,90.0,"[{""text"": ""स्वीकारतात"", ""severity"": ""minor"", ""category"": ""fluency""}, {""text"": ""निरीक्षण करते"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""स्वीकारतात"", ""severity"": ""minor"", ""category"": ""fluency""},
+    {""text"": ""निरीक्षण करते"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""स्वीकारतात""**: While grammatically correct, ""स्वीकारते"" (accepts) would be a more natural and concise choice in this context. 
+* **""निरीक्षण करते""**:  ""परीक्षण करते"" (checks) or ""सत्यापित करते"" (verifies) might be more appropriate and convey the intended meaning of ""ensuring accuracy"" more clearly. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",90,90,"[{""text"": ""गणनेपूर्वी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""गणनेपूर्वी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""गणनेपूर्वी""**  While grammatically correct, it sounds a bit awkward in this context. A more natural phrasing might be ""गणना करण्यापूर्वी"" or ""गणना सुरू करण्यापूर्वी"". 
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90.0,90.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""प्रसंस्करणक इनपुट डिवाइसपासून डेटा स्वीकारतात आणि सटीकता सुनिश्चित करण्यासाठी आणि त्रुटि रोकण्यासाठी कंप्यूटिंग करण्यापूर्वी त्याची निरीक्षण करते."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",70,70,"```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""प्रसंस्करणक"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""डेटा स्वीकारतात"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+**Explanation:**
+
+* **""प्रसंस्करणक""**: While technically correct, ""processor"" is a more common and widely understood term in this context. 
+* **""डेटा स्वीकारतात""**:  This phrasing is a bit awkward. A more natural way to say it would be ""डेटा स्वीकारतो"" (singular) or ""डेटा स्वीकारतात"" (plural) depending on the context. 
+
+
+The translation conveys the general meaning of the source (which is empty), but the minor wording choices could be improved for better clarity and fluency."
+"The orifice through which the exhaust gases leave the chamber, is larger than the intake valve opening.","The orifice, through which the exhaust gases leave the chamber is larger than the intake valve opening.","ज्या मुखातून उत्सर्जक वायू कक्षातून बाहेर पडतात, ते इनटेक व्हॉल्व्हच्या उघडण्यापेक्षा मोठे आहे.",Comma,"दरवाजाचा दरवाजा, ज्यामुळे उत्सर्जन गॅस कॅमेराला बाहेर पडतात, प्रवेश वाल्वच्या खुलण्यापेक्षा मोठा आहे.","दरवाजाचा दरवाजा, ज्यामुळे उत्सर्जन गॅस कॅमेराला बाहेर पडतो, प्रवेश वाल्वच्या खुलण्यापेक्षा मोठा आहे.",60,60,95,95,60,95,0,70,60.0,60.0,"[{""text"": ""दरवाजाचा दरवाजा"", ""severity"": ""critical"", ""category"": ""accuracy""}, {""text"": ""कॅमेराला"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""बाहेर पडतात"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 60,
+  ""errors"": [
+    {""text"": ""दरवाजाचा दरवाजा"", ""severity"": ""critical"", ""category"": ""accuracy""},
+    {""text"": ""कॅमेराला"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""बाहेर पडतात"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""दरवाजाचा दरवाजा""**: This is a repetition and doesn't make sense in the context. It should be something like ""निष्कासन पॉइंट"" or ""उत्सर्जन मार्ग"".
+* **""कॅमेराला""**:  ""कॅमेराला""  means ""to the camera"". The intended meaning is likely ""कक्षातून"" (from the chamber).
+* **""बाहेर पडतात""**: While grammatically correct, ""बाहेर पडतात"" sounds a bit awkward. A smoother translation could be ""बाहेर येतात"" or ""निकास होतात"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""उत्सर्जक वायू"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""इनटेक व्हॉल्व्हच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""उत्सर्जक वायू"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""इनटेक व्हॉल्व्हच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""उत्सर्जक वायू""**: While technically correct, ""exhaust gases"" is a more common and precise term in technical contexts. ""उत्सर्जक वायू"" is understandable but might sound slightly less formal.
+* **""इनटेक व्हॉल्व्हच्या""**:  The use of ""इनटेक व्हॉल्व्हच्या""  is grammatically correct but could be improved stylistically.  A more concise option might be ""intake valve"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",60.0,60.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""दरवाजाचा दरवाजा, ज्यामुळे उत्सर्जन गॅस कॅमेराला बाहेर पडतात, प्रवेश वाल्वच्या खुलण्यापेक्षा मोठा आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""दरवाजाचा दरवाजा, ज्यामुळे उत्सर्जन गॅस कॅमेराला बाहेर पडतात, प्रवेश वाल्वच्या खुलण्यापेक्षा मोठा आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Take no action as the camera operates automatically under all lighting conditions.,"Take no action, as the camera operates automatically under all lighting conditions.","कोणतीही कार्यवाही करू नका, कारण कॅमेरा सर्व प्रकाश परिस्थितीत आपोआप कार्य करतो.",Comma,"कारवाई करू नका, कारण कॅमेरा सर्व प्रकाश परिस्थितीत स्वचालितपणे काम करत आहे.","कारवाई करू नका, कारण कॅमेरा सर्व प्रकाश परिस्थितीत स्वचालितपणे काम करत आहे.",95,95,95,95,95,95,0,90,95.0,95.0,"[{""text"": ""कारवाई करू नका"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""कारवाई करू नका"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""कारवाई करू नका""** - While grammatically correct, it sounds a bit too formal and abrupt. A more natural phrasing in Marathi might be ""कारवाई करू नका"" or ""काहीही करू नका"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""कार्यवाही"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""कार्यवाही"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",95.0,95.0,95,95,20.0,20.0,"```json
+{
+  ""overall_score"": 20,
+  ""errors"": [
+    {""text"": ""कारवाई करू नका, कारण कॅमेरा सर्व प्रकाश परिस्थितीत स्वचालितपणे काम करत आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+The Marathi translation is completely unrelated to the English source.  The English sentence expresses a general statement about perception, while the Marathi sentence talks about not taking action because a camera works automatically in all light conditions.",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [{""text"": ""कारवाई करू नका, कारण कॅमेरा सर्व प्रकाश परिस्थितीत स्वचालितपणे काम करत आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}]
+}
+```"
+The species of fish supported by the reef are varied and abundant food supplies are available to sustain their populations.,"The species of fish supported by the reef are varied, and abundant food supplies are available to sustain their populations.",रीफमुळे आधारलेल्या माशांच्या प्रजाती वैविध्यपूर्ण आहेत आणि त्यांच्या लोकसंख्या टिकवून ठेवण्यासाठी भरपूर अन्न पुरवठा उपलब्ध आहे.,Comma,रीफ द्वारा समर्थित मछलीचे प्रकार विविध आहेत आणि त्यांच्या आबादीसाठी भरपूर खाद्य पुरवठा उपलब्ध आहे.,रीफ द्वारा समर्थित मछलीचे प्रकार विविध आहेत आणि त्यांच्या आबादीसाठी भरपूर खाद्य पुरवठा उपलब्ध आहे.,95,95,95,95,95,95,0,80,90.0,90.0,"[{""text"": ""रीफ द्वारा"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""आबादीसाठी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""रीफ द्वारा"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""आबादीसाठी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""रीफ द्वारा""**: While grammatically correct,  ""रीफ द्वारा"" sounds a bit awkward in Marathi. A more natural phrasing would be ""रीफने"" or ""रीफवर"".
+* **""आबादीसाठी""**:  This phrase is technically correct but could be improved for smoother flow.  ""आपल्या आबादीसाठी"" or ""त्यांच्या आबादीसाठी"" might sound more natural. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""रीफमुळे"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""आधारलेल्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""रीफमुळे"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""आधारलेल्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""रीफमुळे"" and ""आधारलेल्या"":** While grammatically correct, these phrases sound slightly awkward in Marathi. A more natural way to express this would be ""रीफवर राहणाऱ्या"" or ""रीफमध्ये राहणाऱ्या"" (meaning ""living on the reef""). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90.0,90.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""रीफ द्वारा समर्थित मछलीचे प्रकार विविध आहेत आणि त्यांच्या आबादीसाठी भरपूर खाद्य पुरवठा उपलब्ध आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""रीफ द्वारा समर्थित मछलीचे प्रकार विविध आहेत आणि त्यांच्या आबादीसाठी भरपूर खाद्य पुरवठा उपलब्ध आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"At high temperatures, all the ceramic materials show ductility and hardness decreases considerably, leading to a higher risk of deformation under load.","At high temperatures, all the ceramic materials show ductility, and hardness decreases considerably, leading to a higher risk of deformation under load.","उच्च तापमानावर, सर्व सिरामिक साहित्ये तन्यता दर्शवतात आणि कडकपणा मोठ्या प्रमाणात कमी होतो, ज्यामुळे भाराखाली विरूपणाचा धोका वाढतो.",Comma,"उच्च तापमान, सर्व सिरेमिक सामग्रते डक्टिलता आणि कठोरता कमी दिसते, यामुळे लोडत विकृतिचा उच्च जोखिम वाढतो.","उच्च तापमानेत, सर्व सिरेमिक सामग्रते डक्टिलिटी प्रदर्शित करतात, आणि कठोरता मोठ्या प्रमाणात कमी होतात, यामुळे लोड्यात विकृतिचा उच्च जोखिम वाढतो.",85,85,95,95,85,95,0,90,85.0,85.0,"[{""text"": ""डक्टिलता आणि कठोरता कमी दिसते"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""लोडत"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""डक्टिलता आणि कठोरता कमी दिसते"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""लोडत"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""डक्टिलता आणि कठोरता कमी दिसते""**:  While the meaning is conveyed, the phrase ""कमी दिसते"" is not the most natural way to express a decrease in ductility and hardness. A better phrasing would be ""कमी होतो"" or ""कमी होते"". 
+* **""लोडत""**:  This could be improved to ""लोड"" for better fluency. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""तन्यता दर्शवतात"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""तन्यता दर्शवतात"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""तन्यता दर्शवतात""** - While grammatically correct, a more natural and precise Marathi phrasing might be ""तन्यता प्रदर्शित करतात"" or ""तन्यता असतात"".  ""दर्शवतात""  implies a temporary or observable display, while ""प्रदर्शित करतात"" or ""असतात""  better convey the inherent property of ductility. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",85.0,85.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""उच्च तापमान, सर्व सिरेमिक सामग्रते डक्टिलता आणि कठोरता कमी दिसते, यामुळे लोडत विकृतिचा उच्च जोखिम वाढतो."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""उच्च तापमान, सर्व सिरेमिक सामग्रते डक्टिलता आणि कठोरता कमी दिसते, यामुळे लोडत विकृतिचा उच्च जोखिम वाढतो."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"This produces hard copy that can be retained but printed sheets are bulky to handle, so digital storage and viewing are often preferred.","This produces hard copy that can be retained, but printed sheets are bulky to handle, so digital storage and viewing are often preferred.","यामुळे जतन करता येणारी हार्ड कॉपी तयार होते, पण छापलेली पाने हाताळण्यास जाडजूड असल्याने, डिजिटल साठवण आणि पाहण्याला अनेकदा प्राधान्य दिले जाते.",Comma,"हे कठीण कॉपी उत्पन्न करतात, जिसे रद्द केले जाऊ शकते, परंतु प्रिंट शीट संभालण्यासाठी बहुतांश आहेत, म्हणून डिजिटल स्टोरेज आणि दृष्टीने अक्सर आवश् यक आहे.","हे कठीण कॉपी उत्पन्न करतात, जे रद्द केले जाऊ शकतात, परंतु प्रिंट शीट संभालण्यासाठी बहुतांश आहेत, म्हणून डिजिटल स्टोरेज आणि दृष्टीने अक्सर आवश् यक आहे.",65,65,95,95,60,95,0,70,70.0,70.0,"[{""text"": ""कठीण कॉपी"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""रद्द केले जाऊ शकते"", ""severity"": ""major"", ""category"": ""accuracy""}, {""text"": ""बहुतांश आहेत"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""आवश् यक"", ""severity"": ""major"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""कठीण कॉपी"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""रद्द केले जाऊ शकते"", ""severity"": ""major"", ""category"": ""accuracy""},
+    {""text"": ""बहुतांश आहेत"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""आवश् यक"", ""severity"": ""major"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""कठीण कॉपी""**:  A more accurate translation would be ""हार्ड कॉपी"" or ""प्रिंटेड कॉपी"". ""कठीण"" implies difficult to use, not the physical nature of a hard copy.
+* **""रद्द केले जाऊ शकते""**: This means ""can be canceled"".  A better translation would be ""रखता येते"" or ""संग्रहित केले जाऊ शकते"" (can be retained).
+* **""बहुतांश आहेत""**: This phrase is grammatically incorrect and doesn't convey the intended meaning. A better translation would be ""मोठ्या प्रमाणात असतात"" or ""भारी असतात"" (are bulky).
+* **""आवश् यक""**: This is missing a space and should be ""आवश्यक"".  The word itself is correct, but the spacing error makes it look unprofessional. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""हार्ड कॉपी"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""छापलेली पाने"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""हार्ड कॉपी"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""छापलेली पाने"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""हार्ड कॉपी""**: While understandable, ""प्रिंट आउट"" or ""हार्ड कॉपी"" would be more common and precise Marathi terms in this context.
+* **""छापलेली पाने""**:  This is a bit wordy and less natural.  ""प्रिंटेड शीट्स"" or ""प्रिंट आउट"" would be more concise and fluent. 
+
+
+
+Let me know if you'd like me to evaluate another translation!",70.0,70.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""हे कठीण कॉपी उत्पन्न करतात, जिसे रद्द केले जाऊ शकते, परंतु प्रिंट शीट संभालण्यासाठी बहुतांश आहेत, म्हणून डिजिटल स्टोरेज आणि दृष्टीने अक्सर आवश् यक आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""हे कठीण कॉपी उत्पन्न करतात, जिसे रद्द केले जाऊ शकते, परंतु प्रिंट शीट संभालण्यासाठी बहुतांश आहेत, म्हणून डिजिटल स्टोरेज आणि दृष्टीने अक्सर आवश् यक आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Connection to PTT-supplied packet-switch networks will be a prime requirement of the workstation and gateways into these networks are planned by the PTTs to ensure seamless data communication.,"Connection to PTT-supplied packet-switch networks will be a prime requirement of the workstation, and gateways into these networks are planned by the PTTs to ensure seamless data communication.",पीटीटीने पुरवलेल्या पॅकेट-स्विच नेटवर्कशी जोडणी ही वर्कस्टेशनची प्रमुख आवश्यकता असेल आणि अखंड डेटा संवाद सुनिश्चित करण्यासाठी या नेटवर्कमध्ये प्रवेशासाठी गेटवे पीटीटीद्वारे नियोजित आहेत.,Comma,पॅकेट-स्विच नेटवर्कशी कनेक्शन PTT-समोर ठेवलेल्या पॅकेट-स्विच नेटवर्कला कार्यस्थळाची पहिली आवश्यकता होईल आणि डेटा संचार सुनिश्चित करण्यासाठी इन नेटवर्कमध्ये गेटवे योजनाबद्ध आहेत.,पॅकेट-स्विच नेटवर्कशी कनेक्शन PTT-प्रसारित पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन पॅकेट-स्विच नेटवर्कशी कनेक्शन आहे.,90,90,90,90,90,90,0,0,85.0,85.0,"[{""text"": ""PTT-समोर ठेवलेल्या"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""इन नेटवर्कमध्ये"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""PTT-समोर ठेवलेल्या"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""इन नेटवर्कमध्ये"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""PTT-समोर ठेवलेल्या""**:  While grammatically correct, this phrase is a bit awkward. A more natural phrasing might be ""PTT द्वारा प्रदान किए गए"" or ""PTT द्वारा संचालित"".
+* **""इन नेटवर्कमध्ये""**:  This phrase could be improved for clarity.  ""या नेटवर्कमध्ये"" might be a better choice. 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",85,85,"[{""text"": ""वर्कस्टेशनची"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""अखंड"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""वर्कस्टेशनची"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""अखंड"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""वर्कस्टेशनची""**: While grammatically correct, ""वर्कस्टेशनची"" sounds a bit formal and technical. A more natural phrasing might be ""कार्यस्थळाच्या"" or ""कंप्यूटरची"".
+* **""अखंड""**:  ""अखंड""  means ""seamless"" but it's a bit too strong of a word in this context. A softer term like ""सुसंगत"" or ""सहज"" might be more appropriate. 
+
+
+
+Let me know if you'd like me to elaborate on any of these points!",85.0,85.0,85,85,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""पॅकेट-स्विच नेटवर्कशी कनेक्शन PTT-समोर ठेवलेल्या पॅकेट-स्विच नेटवर्कला कार्यस्थळाची पहिली आवश्यकता होईल आणि डेटा संचार सुनिश्चित करण्यासाठी इन नेटवर्कमध्ये गेटवे योजनाबद्ध आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""पॅकेट-स्विच नेटवर्कशी कनेक्शन PTT-समोर ठेवलेल्या पॅकेट-स्विच नेटवर्कला कार्यस्थळाची पहिली आवश्यकता होईल आणि डेटा संचार सुनिश्चित करण्यासाठी इन नेटवर्कमध्ये गेटवे योजनाबद्ध आहेत."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+The system consistently achieved 50 gallons per hour optimum output.,The system consistently achieved 50 gallons per hour — optimum output.,प्रणालीने सातत्याने दर तासाला ५० गॅलन – इष्टतम उत्पादन – गाठले.,Em Dash,प्रणाली निरंतर 50 गॅलोन्स प्रति तास सर्वोत्तम उत्पादन प्राप्त केली.,प्रणाली निरंतर 50 गॅलॉन्स प्रति तास मिळाली - सर्वोत्तम उत्पादन.,95,95,90,90,95,95,0,70,95.0,95.0,"[{""text"": ""सर्वोत्तम"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""सर्वोत्तम"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""सर्वोत्तम""** (sarvottam) means ""best"" or ""optimal"" in Marathi. While it conveys the general meaning, a more precise technical term for ""optimum output"" in this context might be ""उत्पादन क्षमता"" (utpadan kshamata) or ""उत्पादन शिखर"" (utpadan shikhar). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""– इष्टतम उत्पादन –"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""– इष्टतम उत्पादन –"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",95.0,95.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [{""text"": ""प्रणाली निरंतर 50 गॅलोन्स प्रति तास सर्वोत्तम उत्पादन प्राप्त केली."", ""severity"": ""critical"", ""category"": ""accuracy""}]
+}
+```",5,5,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""प्रणाली निरंतर 50 गॅलोन्स प्रति तास सर्वोत्तम उत्पादन प्राप्त केली."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+percentage reduction is critical: over and under reduction cause the ink to be very uneven and prone to smudging.,percentage reduction is critical: over- and underreduction cause the ink to be very uneven and prone to smudging.,टक्केवारीतील घट निर्णायक आहे: जास्त घट आणि कमी घट यांमुळे शाई खूपच असमान होते आणि सहज डाग पडण्याची शक्यता असते.,Hyphen,दर कमी महत्त्वाची आहे: कमी झाल्यावर आणि कमी झाल्यावर इंक खूप अमानवीय आहे आणि धमकी करण्याची संधी आहे.,दर कमी महत्त्वाची आहे: अति- आणि कमी कमी करण्याचे कारण इंक खूप असंतुलित आहे आणि धूम्रपान करण्याची संधी आहे.,60,60,95,95,40,95,0,30,60.0,60.0,"[{""text"": ""कमी झाल्यावर आणि कमी झाल्यावर"", ""severity"": ""major"", ""category"": ""fluency""}, {""text"": ""अमानवीय"", ""severity"": ""critical"", ""category"": ""terminology""}, {""text"": ""धमकी करण्याची संधी आहे"", ""severity"": ""major"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 60,
+  ""errors"": [
+    {""text"": ""कमी झाल्यावर आणि कमी झाल्यावर"", ""severity"": ""major"", ""category"": ""fluency""},
+    {""text"": ""अमानवीय"", ""severity"": ""critical"", ""category"": ""terminology""},
+    {""text"": ""धमकी करण्याची संधी आहे"", ""severity"": ""major"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""कमी झाल्यावर आणि कमी झाल्यावर""**: This phrase is repetitive and grammatically incorrect. It should be rephrased for better fluency.
+* **""अमानवीय""**: This word means ""inhuman"" and doesn't convey the intended meaning of ""uneven"".  A more appropriate term would be ""असमान"" (uneven) or ""अनियमित"" (irregular).
+* **""धमकी करण्याची संधी आहे""**: This translates to ""there is a chance of threatening"". This doesn't accurately reflect the meaning of ""prone to smudging"". A better translation would be ""खराब होण्याची शक्यता आहे"" (there is a chance of it getting smudged). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""जास्त घट"", ""severity"": ""minor"", ""category"": ""style""}, {""text"": ""कमी घट"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""जास्त घट"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""कमी घट"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""जास्त घट"" and ""कमी घट""**: While grammatically correct,  ""over reduction"" and ""under reduction"" are more idiomatic in English.  Using ""जास्त घट"" and ""कमी घट""  sounds a bit literal and less natural in Marathi. 
+
+
+Let me know if you'd like me to evaluate another translation!",60.0,60.0,90,90,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""दर कमी महत्त्वाची आहे: कमी झाल्यावर आणि कमी झाल्यावर इंक खूप अमानवीय आहे आणि धमकी करण्याची संधी आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""दर कमी महत्त्वाची आहे: कमी झाल्यावर आणि कमी झाल्यावर इंक खूप अमानवीय आहे आणि धमकी करण्याची संधी आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+Adopting a user-centered approach is a realistic strategy in the design of both paper and screen based forms.,Adopting a user-centered approach is a realistic strategy in the design of both paper- and screen-based forms.,"वापरकर्ता-केंद्रित दृष्टिकोन स्वीकारणे, कागदावर आधारित आणि स्क्रीनवर आधारित असलेल्या दोन्ही फॉर्म्सच्या डिझाइनमध्ये एक वास्तववादी रणनीती आहे.",Hyphen,उपयोगकर्ता-केंद्रित दृष्टिकोण घेणे हे पेपर आणि स्क्रीन आधारित फॉर्म डिझाइनमध्ये एक यथार्थवादी रणनीति आहे.,उपयोगकर्ता-केंद्रित दृष्टिकोण घेणे पेपर आणि स्क्रीन-आधारित फॉर्मच्या डिझाइनमध्ये एक यथार्थवादी रणनीति आहे.,95,95,95,95,95,95,0,90,95.0,95.0,"[{""text"": ""रणनीति"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""रणनीति"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""रणनीति""**  while accurate,  sounds a bit formal in this context. A more natural word choice for ""strategy"" in this situation might be ""तंत्र"" or ""पद्धत"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",95,95,"[{""text"": ""फॉर्म्सच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""फॉर्म्सच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the Error:**
+
+* **""फॉर्म्सच्या""**: While grammatically correct,  ""फॉर्म्सच्या"" sounds a bit formal and technical. A more natural and user-friendly Marathi phrase might be ""फॉर्मच्या"" or ""प्रपत्रांच्या"". 
+
+
+
+Let me know if you'd like me to evaluate another translation!",95.0,95.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""उपयोगकर्ता-केंद्रित दृष्टिकोण घेणे हे पेपर आणि स्क्रीन आधारित फॉर्म डिझाइनमध्ये एक यथार्थवादी रणनीति आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""उपयोगकर्ता-केंद्रित दृष्टिकोण घेणे"", ""severity"": ""minor"", ""category"": ""style""},
+    {""text"": ""पेपर आणि स्क्रीन आधारित फॉर्म डिझाइनमध्ये"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 50 because the Marathi text seems to be discussing a user-centric approach in form design, which is related to the potential topic of an empty English source. However, without context, it's difficult to assess the accuracy and relevance fully.
+
+* **Errors:**
+    * **""उपयोगकर्ता-केंद्रित दृष्टिकोण घेणे""**: While grammatically correct, this phrase is a bit verbose and could be phrased more concisely in Marathi, depending on the intended tone and context.
+    * **""पेपर आणि स्क्रीन आधारित फॉर्म डिझाइनमध्ये""**: This phrase is too specific.  An empty English source doesn't provide context for this level of detail. It assumes the source was about form design, which might not be the case. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!"
+Morphological studies of paraquat or oxygen toxicity in rats have shown significant cellular damage in lung tissue.,Morphological studies of paraquat- or oxygen-toxicity in rats have shown significant cellular damage in lung tissue.,उंदरांमधील पॅराक्वेट किंवा ऑक्सिजन विषारीपणाच्या रूपात्मक अभ्यासांनी फुफ्फुसाच्या ऊतीमध्ये लक्षणीय पेशींचे नुकसान दर्शविले आहे.,Hyphen,पॅराकॅट किंवा ऑक्सीजन विषाक्तताच्या मॅरफोलॉजिकल अध्ययन मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल.,पॅरक्वाट किंवा ऑक्सीजन विषाक्तताच्या मॉर्फोलॉजिकल अध्ययन रॉसमध्ये फेफुल वाहिकातील गंभीर सेलुलर क्षति साबितली आहे.,0,0,95,95,0,95,0,0,10.0,10.0,"[{""text"": ""पॅराकॅट किंवा ऑक्सीजन विषाक्तताच्या मॅरफोलॉजिकल अध्ययन मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल"", ""severity"": ""critical"", ""category"": ""accuracy""}]","```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""पॅराकॅट किंवा ऑक्सीजन विषाक्तताच्या मॅरफोलॉजिकल अध्ययन मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",90,90,"[{""text"": ""उंदरांमधील"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""पॅराक्वेट किंवा ऑक्सिजन विषारीपणाच्या"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""उंदरांमधील"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""पॅराक्वेट किंवा ऑक्सिजन विषारीपणाच्या"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""उंदरांमधील""**:  While grammatically correct, ""उंदरांमधील"" (in rats) is a bit informal. A more formal and precise term like ""मांसपेशींमधील"" (in rat tissues) would be more suitable in a scientific context.
+
+* **""पॅराक्वेट किंवा ऑक्सिजन विषारीपणाच्या""**: This phrase is a bit wordy. A more concise and scientific way to express it would be ""पॅराक्वेट किंवा ऑक्सिजन विषाणूच्या"" (paraquat or oxygen toxicity). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",10.0,10.0,90,90,0.0,0.0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""पॅराकॅट किंवा ऑक्सीजन विषाक्तताच्या मॅरफोलॉजिकल अध्ययन मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""पॅराकॅट किंवा ऑक्सीजन विषाक्तताच्या मॅरफोलॉजिकल अध्ययन मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल मॅरफोलॉजिकल"", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+One should read G. V. Carey’s chapter Proof Correction in Mind the Stop.,One should read G. V. Carey’s chapter ‘Proof Correction’ in Mind the Stop.,जी. व्ही. कॅरीचा 'माईंड द स्टॉप' मधील 'प्रूफ करेक्शन' हा अध्याय वाचला पाहिजे.,Quotes,G.V.Carey’s Chapter Proof Correction in Mind the Stop.,G.V.Carey’s Chapter ‘Proof Correction’ मध्ये विचार करायचा आहे.,70,70,95,95,70,95,0,70,80.0,80.0,"[{""text"": ""G.V.Carey’s Chapter Proof Correction in Mind the Stop"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 80,
+  ""errors"": [
+    {""text"": ""G.V.Carey’s Chapter Proof Correction in Mind the Stop"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The translation is mostly accurate in conveying the meaning of the source text. However, it lacks proper grammatical structure in Marathi.  
+
+A more natural Marathi translation would be something like:
+
+""G.V. Carey यांच्या पुस्तकातील 'Mind the Stop' मध्ये 'Proof Correction' या कपाटात वाचायला हवे."" 
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,"[{""text"": ""वाचला पाहिजे"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""वाचला पाहिजे"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",80.0,80.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [{""text"": ""G.V.Carey’s Chapter Proof Correction in Mind the Stop."", ""severity"": ""critical"", ""category"": ""accuracy""}]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""G.V.Carey’s Chapter Proof Correction in Mind the Stop."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"The glass content of this material is low, 10% by weight, for this application.","The glass content of this material is low, (10% by weight), for this application.",या सामग्रीतील काचेचे प्रमाण (वजनानुसार १०%) या उपयोगासाठी कमी आहे.,Parenthesis,"ही सामग्रीची ग्लास सामग्री कमी आहे, 10% वजन, या अनुप्रयोगसाठी.","ही सामग्रीची ग्लास सामग्री कमी आहे, (10% वजन) या अनुप्रयोगसाठी.",85,85,95,95,70,95,0,70,85.0,85.0,"[{""text"": ""वजन"", ""severity"": ""minor"", ""category"": ""terminology""}, {""text"": ""या अनुप्रयोगसाठी"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 85,
+  ""errors"": [
+    {""text"": ""वजन"", ""severity"": ""minor"", ""category"": ""terminology""},
+    {""text"": ""या अनुप्रयोगसाठी"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of Errors:**
+
+* **""वजन""**: While ""वजन"" means ""weight"", in this context, it's more natural to use ""भर"" or ""प्रमाण"" to express the percentage by weight. 
+* **""या अनुप्रयोगसाठी""**:  The phrase ""for this application"" is a bit clunky. A more natural phrasing in Marathi would be something like ""या वापरासाठी"" or ""या प्रयत्नासाठी"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",95,95,[],"```json
+{
+  ""overall_score"": 95,
+  ""errors"": []
+}
+```",70.0,70.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""ही सामग्रीची ग्लास सामग्री कमी आहे, 10% वजन, या अनुप्रयोगसाठी."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""ही सामग्रीची ग्लास सामग्री कमी आहे, 10% वजन, या अनुप्रयोगसाठी."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+"During the experiment, the animals will be fed with water, via an automatic system, ad libitum.","During the experiment, the animals will be fed with water, (via an automatic system), ad libitum.","प्रयोगादरम्यान, प्राण्यांना पाणी (स्वयंचलित प्रणालीद्वारे) इच्छेनुसार दिले जाईल.",Parenthesis,"अनुभवाच्या दौरान, पालकांना पाणी, एक ऑटोमेटिक प्रणाली, ad लिबिट्यूम द्वारा पोचले जातील.","अनुभवाच्या दौरान, प्राण्यांना पाणी, (ऑटोमेटिक सिस्टम माध्यमातून) ad libitum खाऊ शकतो.",60,60,95,95,60,95,0,60,60.0,60.0,"[{""text"": ""पालकांना"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""ad लिबिट्यूम द्वारा"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""पोचले जातील"", ""severity"": ""minor"", ""category"": ""fluency""}]","```json
+{
+  ""overall_score"": 60,
+  ""errors"": [
+    {""text"": ""पालकांना"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""ad लिबिट्यूम द्वारा"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""पोचले जातील"", ""severity"": ""minor"", ""category"": ""fluency""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""पालकांना""**:  This translates to ""to the caregivers"" which is not the intended meaning. The correct term would be ""प्राण्यांना"" (to the animals).
+* **""ad लिबिट्यूम द्वारा""**: While ""ad libitum"" is correctly included, the Marathi translation is awkward. A more natural way to express this would be ""अनुपलब्ध"" (ad libitum) or ""आवश्यकतेनुसार"" (as needed).
+* **""पोचले जातील""**: This phrase is grammatically correct but sounds a bit unnatural. A more natural phrasing would be ""प्रदान केले जातील"" (will be provided). 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""इच्छेनुसार"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""इच्छेनुसार"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""इच्छेनुसार""**  while technically correct,  sounds a bit informal in this context. A more formal and precise term like ""अनिवार्य"" (as needed) or ""असीमित"" (unlimited) might be more suitable for a scientific context.",60.0,60.0,90,90,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""अनुभवाच्या दौरान, पालकांना पाणी, एक ऑटोमेटिक प्रणाली, ad लिबिट्यूम द्वारा पोचले जातील."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",0,0,"```json
+{
+  ""overall_score"": 0,
+  ""errors"": [
+    {""text"": ""अनुभवाच्या दौरान, पालकांना पाणी, एक ऑटोमेटिक प्रणाली, ad लिबिट्यूम द्वारा पोचले जातील."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```"
+a water:glycol ratio of 60:40 is preferred.,a water/glycol ratio of 60/40 is preferred.,६०/४० पाण्याचे/ग्लायकॉलचे प्रमाण पसंत केले जाते.,Slash,एक पाणी: ग्लाइकोल अनुपात 60:40 आवश् यक आहे.,पाणी / ग्लाइकोल अनुपात 60/40 आव्हान आहे.,95,95,95,95,95,95,0,80,90.0,90.0,"[{""text"": ""आवश् यक"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""आवश् यक"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+``` 
+
+
+**Explanation of the error:**
+
+* **""आवश् यक""**  while grammatically correct,  sounds a bit too formal and absolute in this context. A more natural phrasing might be ""प्राधान्य"" (preferred) or ""अधिक चांगला"" (better).",95,95,"[{""text"": ""६०/४०"", ""severity"": ""minor"", ""category"": ""style""}]","```json
+{
+  ""overall_score"": 95,
+  ""errors"": [
+    {""text"": ""६०/४०"", ""severity"": ""minor"", ""category"": ""style""}
+  ]
+}
+```",90.0,90.0,95,95,10.0,10.0,"```json
+{
+  ""overall_score"": 10,
+  ""errors"": [
+    {""text"": ""एक पाणी: ग्लाइकोल अनुपात 60:40 आवश् यक आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""एक पाणी: ग्लाइकोल अनुपात 60:40 आवश् यक आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi translation appears to be a technical statement about a water-glycol ratio, but without an English source, it's impossible to determine its accuracy or intended meaning.  
+
+* **Critical Error:** The lack of a corresponding English source makes it impossible to assess the translation's accuracy. It could be a correct statement in isolation, but without context, it's impossible to know if it accurately reflects the intended meaning of an English source. 
+
+
+Let me know if you have a corresponding English source to evaluate!"
+It has thickness of only 16:240 inch.,It has thickness of only 16/240 inch.,त्याची जाडी फक्त १६/२४० इंच आहे.,Slash,त्याची मोटी फक्त 16:240 इंच आहे.,त्याची मोटी फक्त 16/240 इंच आहे.,80,80,95,95,90,95,0,0,70.0,70.0,"[{""text"": ""16:240"", ""severity"": ""major"", ""category"": ""terminology""}, {""text"": ""मोटी"", ""severity"": ""major"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 70,
+  ""errors"": [
+    {""text"": ""16:240"", ""severity"": ""major"", ""category"": ""terminology""},
+    {""text"": ""मोटी"", ""severity"": ""major"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **""16:240""**:  The format ""16:240"" is unusual for expressing thickness. It's likely a typo or misunderstanding of the intended unit. A more common way to express thickness would be ""16.240 inches"" or ""0.16240 inches"".
+* **""मोटी""**: While ""मोटी"" means ""thick"", it's not the most precise term for describing the thickness of an object. A more specific term like ""पातळी"" (thickness) or ""उंची"" (height) might be more appropriate depending on the context. 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",90,90,"[{""text"": ""जाडी"", ""severity"": ""minor"", ""category"": ""terminology""}]","```json
+{
+  ""overall_score"": 90,
+  ""errors"": [
+    {""text"": ""जाडी"", ""severity"": ""minor"", ""category"": ""terminology""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+* **Overall Score:** 90 - The translation is very accurate and conveys the meaning of the English sentence well. 
+
+* **Error:**
+    * **""जाडी""**: While ""जाडी"" can mean ""thickness"" in some contexts, it's more commonly used for the thickness of a liquid or a layer.  A more precise term for the thickness of an object would be ""मोटाई"" or ""पातळी"". 
+
+
+
+Let me know if you have any other translations you'd like me to evaluate!",80.0,80.0,95,95,5.0,5.0,"```json
+{
+  ""overall_score"": 5,
+  ""errors"": [
+    {""text"": ""त्याची मोटी फक्त 16:240 इंच आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+```",50,50,"```json
+{
+  ""overall_score"": 50,
+  ""errors"": [
+    {""text"": ""त्याची मोटी फक्त 16:240 इंच आहे."", ""severity"": ""critical"", ""category"": ""accuracy""}
+  ]
+}
+``` 
+
+
+**Explanation:**
+
+The Marathi sentence seems to be talking about the size of something's ""motor"" (मोटी) being 16:240 inches.  However, without an English source, it's impossible to determine if this is a correct translation or if the meaning is even remotely related.  
+
+Since there's no context from the English source, the translation is marked as a critical error due to a lack of accuracy."
