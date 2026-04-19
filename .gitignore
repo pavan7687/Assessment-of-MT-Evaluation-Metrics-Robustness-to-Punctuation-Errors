@@ -1,0 +1,36 @@
+# Model caches and weights
+data/m2m100_418M/
+data/indic_comet_ckpt/
+data/idf/
+data/*.pkl
+data/*.bin
+data/*.safetensors
+data/*.pth
+data/*.ckpt
+data/indic_comet_train.csv
+data/indic_comet_val.csv
+data/indic_comet_test.csv
+
+# SLURM logs
+slurm_logs/
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem
+*_secret*
