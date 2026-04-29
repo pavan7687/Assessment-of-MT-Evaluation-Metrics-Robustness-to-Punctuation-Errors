@@ -1,20 +1,23 @@
-# Model caches and weights
+# Model caches and weights — large, NOT for git
 data/m2m100_418M/
 data/indic_comet_ckpt/
-data/idf/
-data/*.pkl
-data/*.bin
-data/*.safetensors
-data/*.pth
-data/*.ckpt
+
+# Indic-COMET training data — large, can be re-downloaded from AI4Bharat
 data/indic_comet_train.csv
 data/indic_comet_val.csv
 data/indic_comet_test.csv
+
+# IDF corpus files (10k Samanantar pairs each — can be re-downloaded)
+data/idf/
 
 # SLURM logs
 slurm_logs/
 *.out
 *.err
+
+# Watcher logs
+submit_watcher.log
+.watcher_*.log
 
 # Python
 __pycache__/
@@ -34,3 +37,10 @@ Thumbs.db
 *.key
 *.pem
 *_secret*
+
+# Generic large model files
+*.pkl
+*.bin
+*.safetensors
+*.pth
+*.ckpt
