@@ -1,0 +1,342 @@
+Starting fresh from data/synthetic_v095.csv
+Loaded 2354 rows
+
+======================================================================
+QWEN GEMBA (7B)
+======================================================================
+Loading Qwen/Qwen2.5-7B-Instruct...
+
+Scoring QE_A: broken_src + mt_broken...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+Scoring QE_C: clean_src + mt_broken...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+Scoring QE_D: clean_src + gt...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+Scoring QE_random: random_src + mt_broken...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+Scoring QE_empty: empty_src + mt_broken...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=600
+  650/2354  parsed=650
+  700/2354  parsed=700
+  750/2354  parsed=750
+  800/2354  parsed=800
+  850/2354  parsed=850
+  900/2354  parsed=900
+  950/2354  parsed=950
+  1000/2354  parsed=1000
+  1050/2354  parsed=1050
+  1100/2354  parsed=1100
+  1150/2354  parsed=1150
+  1200/2354  parsed=1200
+  1250/2354  parsed=1250
+  1300/2354  parsed=1300
+  1350/2354  parsed=1350
+  1400/2354  parsed=1400
+  1450/2354  parsed=1450
+  1500/2354  parsed=1500
+  1550/2354  parsed=1550
+  1600/2354  parsed=1600
+  1650/2354  parsed=1650
+  1700/2354  parsed=1700
+  1750/2354  parsed=1750
+  1800/2354  parsed=1800
+  1850/2354  parsed=1850
+  1900/2354  parsed=1900
+  1950/2354  parsed=1950
+  2000/2354  parsed=2000
+  2050/2354  parsed=2050
+  2100/2354  parsed=2100
+  2150/2354  parsed=2150
+  2200/2354  parsed=2200
+  2250/2354  parsed=2250
+  2300/2354  parsed=2300
+  2350/2354  parsed=2350
+  2354/2354  parsed=2354
+  saved to scores/synth_v095_qwen_gemba_smart.csv
+
+======================================================================
+Qwen GEMBA (7B) SMART vs DUMB RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A       69.7243
+QE_B       75.1215
+QE_C       68.6644
+QE_D       75.9779
+QE_random  7.5913
+QE_empty   13.8658
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C            P=0.8962  S=0.8972  K=0.8594
+QE_A vs QE_B            P=0.4183  S=0.4646  K=0.4115
+QE_A vs QE_random       P=-0.0372  S=-0.0742  K=-0.0638
+QE_A vs QE_empty        P=0.0724  S=0.0688  K=0.0617
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 62.1330
+Score drop with empty source:  55.8585
+>> Model READS the source
+
+QE_B mean: 75.1215   QE_A mean: 69.7243
+>> Evidence for SMART
+Sentences where gt >= mt_broken: 1956/2354
+
+Scores saved to scores/synth_v095_qwen_gemba_smart.csv

@@ -1,0 +1,41 @@
+Loaded 2354 rows
+
+======================================================================
+LABSE
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+LaBSE SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.7856
+QE_B (broken_src + gt):          0.7953
+QE_C (clean_src + mt_broken):    0.7615
+QE_D (clean_src + gt):           0.8187
+QE_random (random_src + mt):     0.1876
+QE_empty (empty_src + mt):       0.2458
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9475
+QE_A vs QE_B (mt_broken vs gt):        0.4885
+QE_A vs QE_random (vs random src):     0.2307
+QE_A vs QE_empty (vs empty src):       0.3028
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.5980
+Score drop with empty source:  0.5398
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.7953
+QE_A (broken_src + mt_broken) mean: 0.7856
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 1169/2354
+
+Scores saved to scores/synth_v095_labse_smart.csv

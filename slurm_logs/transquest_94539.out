@@ -1,0 +1,79 @@
+Loaded 54 rows
+
+======================================================================
+MONOTRANSQUEST
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+SIAMESETRANSQUEST
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+MonoTransQuest SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.5982
+QE_B (broken_src + gt):          0.6572
+QE_C (clean_src + mt_broken):    0.5973
+QE_D (clean_src + gt):           0.6586
+QE_random (random_src + mt):     0.3456
+QE_empty (empty_src + mt):       0.3309
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9930
+QE_A vs QE_B (mt_broken vs gt):        0.5840
+QE_A vs QE_random (vs random src):     0.7356
+QE_A vs QE_empty (vs empty src):       0.6159
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.2526
+Score drop with empty source:  0.2673
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.6572
+QE_A (broken_src + mt_broken) mean: 0.5982
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 39/54
+
+======================================================================
+SiameseTransQuest SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.7477
+QE_B (broken_src + gt):          0.7637
+QE_C (clean_src + mt_broken):    0.7441
+QE_D (clean_src + gt):           0.7698
+QE_random (random_src + mt):     0.5398
+QE_empty (empty_src + mt):       0.2242
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9946
+QE_A vs QE_B (mt_broken vs gt):        0.3840
+QE_A vs QE_random (vs random src):     0.7634
+QE_A vs QE_empty (vs empty src):       -0.2081
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.2080
+Score drop with empty source:  0.5236
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.7637
+QE_A (broken_src + mt_broken) mean: 0.7477
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 22/54
+
+Scores saved to scores/transquest_smart_test.csv

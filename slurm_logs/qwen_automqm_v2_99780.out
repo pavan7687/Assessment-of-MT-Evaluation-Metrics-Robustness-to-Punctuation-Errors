@@ -1,0 +1,81 @@
+Loading Qwen2.5-7B-Instruct...
+Loaded 54 rows
+
+[AutoMQM v2] QE_A (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[AutoMQM v2] QE_B (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[AutoMQM v2] QE_C (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[AutoMQM v2] QE_D (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[AutoMQM v2] QE_random (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[AutoMQM v2] QE_empty (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+======================================================================
+AutoMQM v2 SMART vs DUMB TEST  (Qwen2.5-7B-Instruct)
+======================================================================
+
+Valid scores: A=53, B=54, C=53, D=54, rand=54, empty=54
+
+--- Mean Scores (0-100) ---
+QE_A (broken_src + mt_broken):   90.81
+QE_B (broken_src + gt):          90.09
+QE_C (clean_src + mt_broken):    90.21
+QE_D (clean_src + gt):           89.50
+QE_random (random_src + mt):     100.00
+QE_empty (empty_src + mt):       99.72
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.5415
+QE_A vs QE_B (mt_broken vs gt):        0.0778
+QE_A vs QE_random (vs random src):     nan
+QE_A vs QE_empty (vs empty src):       -0.0529
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: -9.19
+Score drop with empty source:  -8.91
+>> Model READS the source
+
+QE_B mean: 90.09   QE_A mean: 90.81
+>> Evidence for SMART (recovers user intent)
+Sentences where gt >= mt_broken: 28/53
+
+Saved to scores/qwen_llm_judge.csv

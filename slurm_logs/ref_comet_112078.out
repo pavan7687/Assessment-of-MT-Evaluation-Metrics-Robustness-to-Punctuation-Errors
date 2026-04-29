@@ -1,0 +1,35 @@
+Loaded 2354 rows from data/synthetic_v095_realgt.csv
+
+Loading COMET-DA...
+  Scoring broken...
+  Scoring clean...
+
+COMET-DA:
+  broken=0.5308  clean=0.5661  drop=0.0353
+  P=0.7392  S=0.7406  K=0.5577
+
+Loading xCOMET-XL...
+  Scoring broken...
+  Scoring clean...
+
+xCOMET-XL-ref:
+  broken=0.3645  clean=0.3911  drop=0.0266
+  P=0.8193  S=0.7731  K=0.5850
+
+Loading Indic-COMET...
+  Scoring broken...
+  Scoring clean...
+
+Indic-COMET:
+  broken=0.5039  clean=0.5573  drop=0.0534
+  P=0.7122  S=0.7172  K=0.5341
+
+================================================================================
+SUMMARY (synthetic data, real Samanantar gt)
+================================================================================
+       metric  broken  clean   drop  pearson  spearman  kendall
+     COMET-DA  0.5308 0.5661 0.0353   0.7392    0.7406   0.5577
+xCOMET-XL-ref  0.3645 0.3911 0.0266   0.8193    0.7731   0.5850
+  Indic-COMET  0.5039 0.5573 0.0534   0.7122    0.7172   0.5341
+
+Saved to scores/synth_realgt_refbased_comet.csv

@@ -1,0 +1,147 @@
+(indic_comet_env) [25m0803@login1 indic_comet_robustness]$ python scripts/score_refbased_classical.py
+Loaded 54 rows
+
+Computing BLEU...
+
+======================================================================
+BLEU  (reference-based)
+======================================================================
+
+--- Mean Scores ---
+mt_broken vs gt:  7.9468
+mt_clean  vs gt:  9.2920
+Drop (clean - broken):  1.3452
+>> Broken source produced WORSE translations (expected)
+
+Pearson r(broken, clean) = 0.9087
+
+--- Per-punctuation-type breakdown ---
+   punct_type  n  broken_mean  clean_mean  drop
+        Colon  3        8.819      10.706 1.887
+        Comma 38        8.701       9.629 0.928
+      Em Dash  1        4.070       4.070 0.000
+       Hyphen  3        4.705       5.842 1.137
+  Parenthesis  2        5.180       9.688 4.507
+Question Mark  1        5.074       8.533 3.459
+       Quotes  2        3.462       3.462 0.000
+   Semi Colon  2        3.970      10.610 6.640
+        Slash  2       11.776      13.051 1.275
+
+Computing spBLEU...
+
+======================================================================
+spBLEU  (reference-based)
+======================================================================
+
+--- Mean Scores ---
+mt_broken vs gt:  8.4509
+mt_clean  vs gt:  9.7582
+Drop (clean - broken):  1.3073
+>> Broken source produced WORSE translations (expected)
+
+Pearson r(broken, clean) = 0.8415
+
+--- Per-punctuation-type breakdown ---
+   punct_type  n  broken_mean  clean_mean  drop
+        Colon  3        6.615       7.832 1.217
+        Comma 38        9.536      10.436 0.900
+      Em Dash  1        3.255       3.255 0.000
+       Hyphen  3        7.592       9.786 2.194
+  Parenthesis  2        3.467      10.134 6.667
+Question Mark  1        2.359       4.390 2.031
+       Quotes  2        1.560       3.101 1.541
+   Semi Colon  2        6.056       9.673 3.617
+        Slash  2       11.784      12.030 0.246
+
+Computing chrF++...
+
+======================================================================
+chrF++  (reference-based)
+======================================================================
+
+--- Mean Scores ---
+mt_broken vs gt:  29.0605
+mt_clean  vs gt:  30.8244
+Drop (clean - broken):  1.7639
+>> Broken source produced WORSE translations (expected)
+
+Pearson r(broken, clean) = 0.8379
+
+--- Per-punctuation-type breakdown ---
+   punct_type  n  broken_mean  clean_mean   drop
+        Colon  3       31.388      35.350  3.962
+        Comma 38       31.656      32.419  0.764
+      Em Dash  1       25.290      25.647  0.357
+       Hyphen  3       24.924      28.986  4.062
+  Parenthesis  2       26.436      30.277  3.840
+Question Mark  1       17.572      18.953  1.381
+       Quotes  2        7.947      10.725  2.778
+   Semi Colon  2       15.318      28.116 12.798
+        Slash  2       27.575      28.368  0.794
+
+Computing TER...
+
+======================================================================
+TER  (reference-based)
+======================================================================
+
+--- Mean Scores ---
+mt_broken vs gt:  -95.8835
+mt_clean  vs gt:  -85.5915
+Drop (clean - broken):  10.2920
+>> Broken source produced WORSE translations (expected)
+
+Pearson r(broken, clean) = 0.2468
+
+--- Per-punctuation-type breakdown ---
+   punct_type  n  broken_mean  clean_mean    drop
+        Colon  3      -85.606     -69.024  16.583
+        Comma 38      -94.704     -85.278   9.426
+      Em Dash  1      -90.909    -100.000  -9.091
+       Hyphen  3     -101.964     -84.286  17.679
+  Parenthesis  2     -125.000    -112.500  12.500
+Question Mark  1      -77.778     -88.889 -11.111
+       Quotes  2      -95.455     -95.455   0.000
+   Semi Colon  2     -120.000     -83.333  36.667
+        Slash  2      -83.333     -75.000   8.333
+
+Computing METEOR...
+
+======================================================================
+METEOR  (reference-based)
+======================================================================
+
+--- Mean Scores ---
+mt_broken vs gt:  16.4525
+mt_clean  vs gt:  17.2304
+Drop (clean - broken):  0.7779
+>> Broken source produced WORSE translations (expected)
+
+Pearson r(broken, clean) = 0.7900
+
+--- Per-punctuation-type breakdown ---
+   punct_type  n  broken_mean  clean_mean   drop
+        Colon  3       21.326      27.105  5.779
+        Comma 38       18.042      18.063  0.021
+      Em Dash  1        4.587       0.000 -4.587
+       Hyphen  3       14.288      12.475 -1.813
+  Parenthesis  2        5.000       8.012  3.012
+Question Mark  1       11.236       5.618 -5.618
+       Quotes  2        2.315       2.315  0.000
+   Semi Colon  2        6.479      23.220 16.741
+        Slash  2       26.302      26.302  0.000
+
+All scores saved to scores/refbased_classical.csv
+
+======================================================================
+CORPUS-LEVEL SUMMARY (means)
+======================================================================
+metric   broken    clean    drop
+  BLEU   7.9468   9.2920  1.3452
+spBLEU   8.4509   9.7582  1.3073
+chrF++  29.0605  30.8244  1.7639
+   TER -95.8835 -85.5915 10.2920
+METEOR  16.4525  17.2304  0.7779
+
+(Note: TER scores flipped to higher=better for consistency)
+(indic_comet_env) [25m0803@login1 indic_comet_robustness]$ 

@@ -1,0 +1,342 @@
+Starting fresh from data/synthetic_v095.csv
+Loaded 2354 rows
+
+======================================================================
+QWEN AUTOMQM V3 (14B)
+======================================================================
+Loading Qwen/Qwen2.5-14B-Instruct...
+
+Scoring QE_A: broken_src + mt_broken...
+  50/2354  parsed=49
+  100/2354  parsed=99
+  150/2354  parsed=149
+  200/2354  parsed=199
+  250/2354  parsed=248
+  300/2354  parsed=298
+  350/2354  parsed=348
+  400/2354  parsed=396
+  450/2354  parsed=445
+  500/2354  parsed=494
+  550/2354  parsed=544
+  600/2354  parsed=592
+  650/2354  parsed=641
+  700/2354  parsed=691
+  750/2354  parsed=741
+  800/2354  parsed=791
+  850/2354  parsed=839
+  900/2354  parsed=889
+  950/2354  parsed=938
+  1000/2354  parsed=988
+  1050/2354  parsed=1038
+  1100/2354  parsed=1087
+  1150/2354  parsed=1137
+  1200/2354  parsed=1186
+  1250/2354  parsed=1235
+  1300/2354  parsed=1285
+  1350/2354  parsed=1334
+  1400/2354  parsed=1383
+  1450/2354  parsed=1432
+  1500/2354  parsed=1482
+  1550/2354  parsed=1530
+  1600/2354  parsed=1580
+  1650/2354  parsed=1627
+  1700/2354  parsed=1676
+  1750/2354  parsed=1725
+  1800/2354  parsed=1774
+  1850/2354  parsed=1824
+  1900/2354  parsed=1874
+  1950/2354  parsed=1923
+  2000/2354  parsed=1973
+  2050/2354  parsed=2023
+  2100/2354  parsed=2073
+  2150/2354  parsed=2123
+  2200/2354  parsed=2173
+  2250/2354  parsed=2223
+  2300/2354  parsed=2273
+  2350/2354  parsed=2323
+  2354/2354  parsed=2326
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=596
+  650/2354  parsed=646
+  700/2354  parsed=696
+  750/2354  parsed=745
+  800/2354  parsed=795
+  850/2354  parsed=843
+  900/2354  parsed=893
+  950/2354  parsed=943
+  1000/2354  parsed=993
+  1050/2354  parsed=1043
+  1100/2354  parsed=1092
+  1150/2354  parsed=1142
+  1200/2354  parsed=1191
+  1250/2354  parsed=1241
+  1300/2354  parsed=1291
+  1350/2354  parsed=1341
+  1400/2354  parsed=1391
+  1450/2354  parsed=1441
+  1500/2354  parsed=1489
+  1550/2354  parsed=1535
+  1600/2354  parsed=1585
+  1650/2354  parsed=1633
+  1700/2354  parsed=1683
+  1750/2354  parsed=1733
+  1800/2354  parsed=1783
+  1850/2354  parsed=1833
+  1900/2354  parsed=1883
+  1950/2354  parsed=1931
+  2000/2354  parsed=1981
+  2050/2354  parsed=2031
+  2100/2354  parsed=2081
+  2150/2354  parsed=2131
+  2200/2354  parsed=2181
+  2250/2354  parsed=2231
+  2300/2354  parsed=2281
+  2350/2354  parsed=2331
+  2354/2354  parsed=2335
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+Scoring QE_C: clean_src + mt_broken...
+  50/2354  parsed=49
+  100/2354  parsed=99
+  150/2354  parsed=149
+  200/2354  parsed=199
+  250/2354  parsed=248
+  300/2354  parsed=298
+  350/2354  parsed=348
+  400/2354  parsed=396
+  450/2354  parsed=445
+  500/2354  parsed=494
+  550/2354  parsed=544
+  600/2354  parsed=592
+  650/2354  parsed=641
+  700/2354  parsed=689
+  750/2354  parsed=739
+  800/2354  parsed=789
+  850/2354  parsed=837
+  900/2354  parsed=887
+  950/2354  parsed=936
+  1000/2354  parsed=986
+  1050/2354  parsed=1036
+  1100/2354  parsed=1085
+  1150/2354  parsed=1135
+  1200/2354  parsed=1184
+  1250/2354  parsed=1233
+  1300/2354  parsed=1283
+  1350/2354  parsed=1332
+  1400/2354  parsed=1382
+  1450/2354  parsed=1431
+  1500/2354  parsed=1481
+  1550/2354  parsed=1528
+  1600/2354  parsed=1578
+  1650/2354  parsed=1624
+  1700/2354  parsed=1673
+  1750/2354  parsed=1722
+  1800/2354  parsed=1770
+  1850/2354  parsed=1820
+  1900/2354  parsed=1870
+  1950/2354  parsed=1919
+  2000/2354  parsed=1969
+  2050/2354  parsed=2019
+  2100/2354  parsed=2069
+  2150/2354  parsed=2119
+  2200/2354  parsed=2169
+  2250/2354  parsed=2219
+  2300/2354  parsed=2269
+  2350/2354  parsed=2319
+  2354/2354  parsed=2322
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+Scoring QE_D: clean_src + gt...
+  50/2354  parsed=50
+  100/2354  parsed=100
+  150/2354  parsed=150
+  200/2354  parsed=200
+  250/2354  parsed=250
+  300/2354  parsed=300
+  350/2354  parsed=350
+  400/2354  parsed=400
+  450/2354  parsed=450
+  500/2354  parsed=500
+  550/2354  parsed=550
+  600/2354  parsed=596
+  650/2354  parsed=646
+  700/2354  parsed=696
+  750/2354  parsed=745
+  800/2354  parsed=794
+  850/2354  parsed=842
+  900/2354  parsed=892
+  950/2354  parsed=942
+  1000/2354  parsed=992
+  1050/2354  parsed=1042
+  1100/2354  parsed=1091
+  1150/2354  parsed=1141
+  1200/2354  parsed=1190
+  1250/2354  parsed=1240
+  1300/2354  parsed=1290
+  1350/2354  parsed=1340
+  1400/2354  parsed=1390
+  1450/2354  parsed=1440
+  1500/2354  parsed=1489
+  1550/2354  parsed=1537
+  1600/2354  parsed=1586
+  1650/2354  parsed=1634
+  1700/2354  parsed=1683
+  1750/2354  parsed=1733
+  1800/2354  parsed=1783
+  1850/2354  parsed=1833
+  1900/2354  parsed=1883
+  1950/2354  parsed=1931
+  2000/2354  parsed=1981
+  2050/2354  parsed=2031
+  2100/2354  parsed=2081
+  2150/2354  parsed=2131
+  2200/2354  parsed=2181
+  2250/2354  parsed=2231
+  2300/2354  parsed=2281
+  2350/2354  parsed=2331
+  2354/2354  parsed=2335
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+Scoring QE_random: random_src + mt_broken...
+  50/2354  parsed=49
+  100/2354  parsed=99
+  150/2354  parsed=149
+  200/2354  parsed=199
+  250/2354  parsed=248
+  300/2354  parsed=298
+  350/2354  parsed=348
+  400/2354  parsed=396
+  450/2354  parsed=445
+  500/2354  parsed=494
+  550/2354  parsed=544
+  600/2354  parsed=593
+  650/2354  parsed=641
+  700/2354  parsed=689
+  750/2354  parsed=739
+  800/2354  parsed=788
+  850/2354  parsed=836
+  900/2354  parsed=886
+  950/2354  parsed=935
+  1000/2354  parsed=985
+  1050/2354  parsed=1035
+  1100/2354  parsed=1084
+  1150/2354  parsed=1134
+  1200/2354  parsed=1183
+  1250/2354  parsed=1232
+  1300/2354  parsed=1282
+  1350/2354  parsed=1330
+  1400/2354  parsed=1380
+  1450/2354  parsed=1429
+  1500/2354  parsed=1479
+  1550/2354  parsed=1526
+  1600/2354  parsed=1576
+  1650/2354  parsed=1623
+  1700/2354  parsed=1672
+  1750/2354  parsed=1721
+  1800/2354  parsed=1768
+  1850/2354  parsed=1817
+  1900/2354  parsed=1866
+  1950/2354  parsed=1914
+  2000/2354  parsed=1964
+  2050/2354  parsed=2014
+  2100/2354  parsed=2064
+  2150/2354  parsed=2114
+  2200/2354  parsed=2164
+  2250/2354  parsed=2214
+  2300/2354  parsed=2264
+  2350/2354  parsed=2314
+  2354/2354  parsed=2318
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+Scoring QE_empty: empty_src + mt_broken...
+  50/2354  parsed=49
+  100/2354  parsed=99
+  150/2354  parsed=149
+  200/2354  parsed=199
+  250/2354  parsed=248
+  300/2354  parsed=298
+  350/2354  parsed=348
+  400/2354  parsed=396
+  450/2354  parsed=445
+  500/2354  parsed=494
+  550/2354  parsed=544
+  600/2354  parsed=592
+  650/2354  parsed=641
+  700/2354  parsed=690
+  750/2354  parsed=740
+  800/2354  parsed=790
+  850/2354  parsed=838
+  900/2354  parsed=888
+  950/2354  parsed=937
+  1000/2354  parsed=987
+  1050/2354  parsed=1037
+  1100/2354  parsed=1086
+  1150/2354  parsed=1136
+  1200/2354  parsed=1184
+  1250/2354  parsed=1233
+  1300/2354  parsed=1283
+  1350/2354  parsed=1332
+  1400/2354  parsed=1382
+  1450/2354  parsed=1431
+  1500/2354  parsed=1481
+  1550/2354  parsed=1528
+  1600/2354  parsed=1578
+  1650/2354  parsed=1625
+  1700/2354  parsed=1674
+  1750/2354  parsed=1723
+  1800/2354  parsed=1770
+  1850/2354  parsed=1819
+  1900/2354  parsed=1869
+  1950/2354  parsed=1918
+  2000/2354  parsed=1968
+  2050/2354  parsed=2018
+  2100/2354  parsed=2068
+  2150/2354  parsed=2118
+  2200/2354  parsed=2168
+  2250/2354  parsed=2218
+  2300/2354  parsed=2268
+  2350/2354  parsed=2318
+  2354/2354  parsed=2321
+  saved to scores/synth_v095_qwen14b_automqm_smart.csv
+
+======================================================================
+Qwen AutoMQM v3 (14B) SMART vs DUMB RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A       61.6466
+QE_B       67.2368
+QE_C       61.0418
+QE_D       68.6655
+QE_random  5.1726
+QE_empty   0.1831
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C            P=nan  S=nan  K=nan
+QE_A vs QE_B            P=nan  S=nan  K=nan
+QE_A vs QE_random       P=nan  S=nan  K=nan
+QE_A vs QE_empty        P=nan  S=nan  K=nan
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 56.4740
+Score drop with empty source:  61.4635
+>> Model READS the source
+
+QE_B mean: 67.2368   QE_A mean: 61.6466
+>> Evidence for SMART
+Sentences where gt >= mt_broken: 1816/2313
+
+Scores saved to scores/synth_v095_qwen14b_automqm_smart.csv

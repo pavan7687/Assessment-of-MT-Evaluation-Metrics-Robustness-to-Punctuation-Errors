@@ -1,0 +1,25 @@
+Device: cuda
+Loaded 2354 rows from data/synthetic_v095_realgt.csv
+Loading BERTScore...
+  Scoring broken...
+  Scoring clean...
+
+BERTScore-F1:
+  broken=88.1897  clean=88.8400  drop=0.6503
+  P=0.6655  S=0.7701  K=0.5931
+Loading BLEURT-20...
+  Scoring broken...
+  Scoring clean...
+
+BLEURT-20:
+  broken=0.5458  clean=0.5799  drop=0.0341
+  P=0.7634  S=0.7647  K=0.5844
+
+================================================================================
+SUMMARY (synthetic data, real Samanantar gt)
+================================================================================
+      metric  broken   clean   drop  pearson  spearman  kendall
+BERTScore-F1 88.1897 88.8400 0.6503   0.6655    0.7701   0.5931
+   BLEURT-20  0.5458  0.5799 0.0341   0.7634    0.7647   0.5844
+
+Saved to scores/synth_realgt_refbased_neural.csv

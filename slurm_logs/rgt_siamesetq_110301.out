@@ -1,0 +1,41 @@
+Loaded 2354 rows
+
+======================================================================
+SIAMESETRANSQUEST
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+SiameseTransQuest SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.7105
+QE_B (broken_src + gt):          0.6347
+QE_C (clean_src + mt_broken):    0.7121
+QE_D (clean_src + gt):           0.6473
+QE_random (random_src + mt):     0.4826
+QE_empty (empty_src + mt):       0.1736
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C (broken vs clean src)      P=0.9762  S=0.9611  K=0.8531
+QE_A vs QE_B (mt_broken vs gt)          P=0.3431  S=0.4448  K=0.3137
+QE_A vs QE_random (vs random src)       P=0.3604  S=0.2228  K=0.1512
+QE_A vs QE_empty  (vs empty src)        P=0.2117  S=0.1517  K=0.1023
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.2279
+Score drop with empty source:  0.5369
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.6347
+QE_A (broken_src + mt_broken) mean: 0.7105
+>> Evidence for DUMB (surface matching)
+Sentences where gt scores >= mt_broken: 534/2354
+
+Scores saved to scores/synth_v095_realgt_siametq_smart.csv

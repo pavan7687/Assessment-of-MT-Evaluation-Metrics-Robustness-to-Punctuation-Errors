@@ -1,0 +1,37 @@
+Loaded 10000 clean English sentences
+  Comma: 2676 candidates available
+  Apostrophe: 432 candidates available
+  Semi Colon: 0 candidates available
+  Colon: 363 candidates available
+  Quotes: 185 candidates available
+  Parenthesis: 250 candidates available
+  Hyphen: 591 candidates available
+  Question Mark: 564 candidates available
+  Slash: 29 candidates available
+
+Total candidate pairs: 1964
+Loading M2M100...
+
+Translating clean sources...
+Translating broken sources...
+
+Loading LaBSE for filtering...
+
+============================================================
+KEPT (MT differs):      1468  (74.7%)
+DROPPED (MT identical): 496  (25.3%)
+============================================================
+
+Kept per punct_type:
+punct_type
+Question Mark    268
+Colon            253
+Hyphen           201
+Parenthesis      193
+Apostrophe       190
+Quotes           177
+Comma            165
+Slash             21
+Name: count, dtype: int64
+
+Saved to data/synthetic_pairs_filtered.csv

@@ -1,0 +1,41 @@
+Loaded 2354 rows
+
+======================================================================
+XCOMET-XL (QE)
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+xCOMET-XL (QE) SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.4761
+QE_B (broken_src + gt):          0.4935
+QE_C (clean_src + mt_broken):    0.4659
+QE_D (clean_src + gt):           0.4963
+QE_random (random_src + mt):     0.2008
+QE_empty (empty_src + mt):       0.3438
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9813
+QE_A vs QE_B (mt_broken vs gt):        0.8053
+QE_A vs QE_random (vs random src):     0.3484
+QE_A vs QE_empty (vs empty src):       0.7306
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.2754
+Score drop with empty source:  0.1324
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.4935
+QE_A (broken_src + mt_broken) mean: 0.4761
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 1279/2354
+
+Scores saved to scores/synth_v095_xcomet_smart.csv

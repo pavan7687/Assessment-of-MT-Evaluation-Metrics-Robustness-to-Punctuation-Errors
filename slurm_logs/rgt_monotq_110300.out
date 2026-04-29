@@ -1,0 +1,41 @@
+Loaded 2354 rows
+
+======================================================================
+MONOTRANSQUEST
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+MonoTransQuest SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.5873
+QE_B (broken_src + gt):          0.5620
+QE_C (clean_src + mt_broken):    0.5904
+QE_D (clean_src + gt):           0.5697
+QE_random (random_src + mt):     0.3174
+QE_empty (empty_src + mt):       0.3709
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C (broken vs clean src)      P=0.9799  S=0.9717  K=0.8813
+QE_A vs QE_B (mt_broken vs gt)          P=0.3390  S=0.3934  K=0.2710
+QE_A vs QE_random (vs random src)       P=0.3587  S=0.2760  K=0.1900
+QE_A vs QE_empty  (vs empty src)        P=0.4806  S=0.4538  K=0.3176
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.2699
+Score drop with empty source:  0.2164
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.5620
+QE_A (broken_src + mt_broken) mean: 0.5873
+>> Evidence for DUMB (surface matching)
+Sentences where gt scores >= mt_broken: 970/2354
+
+Scores saved to scores/synth_v095_realgt_monotq_smart.csv

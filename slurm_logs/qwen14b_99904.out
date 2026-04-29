@@ -1,0 +1,73 @@
+Loading Qwen2.5-14B-Instruct...
+Loaded 54 rows
+
+[14B v3] QE_A (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[14B v3] QE_B (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[14B v3] QE_C (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[14B v3] QE_D (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[14B v3] QE_random (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[14B v3] QE_empty (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+======================================================================
+AutoMQM v3 (Qwen2.5-14B-Instruct) SMART vs DUMB
+======================================================================
+
+Valid: A=53, B=54, C=53, D=54, rand=53, empty=54
+
+--- Mean Scores ---
+QE_A: 72.83  QE_B: 83.61  QE_C: 70.85
+QE_D: 83.70  QE_random: 5.00  QE_empty: 0.37
+
+--- Pearson with QE_A ---
+vs QE_C: 0.9516  vs QE_B: 0.3471
+vs random: 0.2297  vs empty: -0.2378
+
+Drop (random): 67.83   Drop (empty): 72.46
+>> Model READS the source
+
+QE_B=83.61  QE_A=72.83
+>> SMART
+gt >= mt_broken: 46/53
+
+Saved to scores/qwen_llm_judge.csv

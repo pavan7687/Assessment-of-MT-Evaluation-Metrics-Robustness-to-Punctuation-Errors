@@ -1,0 +1,159 @@
+Loading Qwen2.5-7B-Instruct...
+Model on: cuda:0
+Loaded 54 rows
+
+[GEMBA] QE_A (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_B (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_C (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_D (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_random (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_empty (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+======================================================================
+GEMBA SMART vs DUMB TEST  (Qwen2.5-7B-Instruct)
+======================================================================
+
+Valid scores: A=54, B=54, C=54, D=54, rand=54, empty=54
+
+--- Mean Scores (0-100) ---
+QE_A (broken_src + mt_broken):   73.65
+QE_B (broken_src + gt):          83.19
+QE_C (clean_src + mt_broken):    73.93
+QE_D (clean_src + gt):           84.52
+QE_random (random_src + mt):     14.91
+QE_empty (empty_src + mt):       18.98
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9739
+QE_A vs QE_B (mt_broken vs gt):        0.2162
+QE_A vs QE_random (vs random src):     0.1906
+QE_A vs QE_empty (vs empty src):       0.2114
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 58.74
+Score drop with empty source:  54.67
+>> Model READS the source
+
+QE_B mean: 83.19   QE_A mean: 73.65
+>> Evidence for SMART (recovers user intent)
+Sentences where gt >= mt_broken: 46/54
+
+[AutoMQM] QE_A (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[AutoMQM] QE_B (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[AutoMQM] QE_C (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[AutoMQM] QE_D (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[AutoMQM] QE_random (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[AutoMQM] QE_empty (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+======================================================================
+AutoMQM SMART vs DUMB TEST  (Qwen2.5-7B-Instruct)
+======================================================================
+
+Valid scores: A=21, B=32, C=24, D=34, rand=41, empty=24
+
+--- Mean Scores (0-100) ---
+QE_A (broken_src + mt_broken):   96.14
+QE_B (broken_src + gt):          94.22
+QE_C (clean_src + mt_broken):    95.25
+QE_D (clean_src + gt):           94.29
+QE_random (random_src + mt):     99.63
+QE_empty (empty_src + mt):       99.79
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9140
+QE_A vs QE_B (mt_broken vs gt):        0.1827
+QE_A vs QE_random (vs random src):     0.3068
+QE_A vs QE_empty (vs empty src):       nan
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: -3.49
+Score drop with empty source:  -3.65
+>> Model READS the source
+
+QE_B mean: 94.22   QE_A mean: 96.14
+>> Evidence for SMART (recovers user intent)
+Sentences where gt >= mt_broken: 11/14
+
+All scores saved to scores/qwen_llm_judge.csv

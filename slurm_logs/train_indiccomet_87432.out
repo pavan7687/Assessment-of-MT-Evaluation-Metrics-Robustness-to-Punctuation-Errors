@@ -1,0 +1,52 @@
+Sun Apr  5 15:20:54 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    Off |   00000000:C1:00.0 Off |                    0 |
+| N/A   40C    P0             85W /  350W |       1MiB /  46068MiB |      2%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+---
+Loading COMET-DA checkpoint...
+Model loaded successfully
+Train samples: 4996
+Val samples: 1000
+Starting training...
+┏━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name                ┃ Type               ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ encoder             │ XLMREncoder        │  558 M │ train │     0 │
+│ 1 │ layerwise_attention │ LayerwiseAttention │     26 │ train │     0 │
+│ 2 │ train_metrics       │ RegressionMetrics  │      0 │ train │     0 │
+│ 3 │ val_metrics         │ ModuleList         │      0 │ train │     0 │
+│ 4 │ estimator           │ FeedForward        │ 22.0 M │ train │     0 │
+└───┴─────────────────────┴────────────────────┴────────┴───────┴───────┘
+Trainable params: 22.0 M                                                        
+Non-trainable params: 558 M                                                     
+Total params: 580 M                                                             
+Total estimated model params size (MB): 2.3 K                                   
+Modules in train mode: 458                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+Epoch 8/9  ━━━━━━━━━━━━━━━━ 313/313 0:01:20 • 0:00:00 3.87it/s v_num: 0.000     
+                                                               val_kendall:     
+                                                               0.466            
+                                                               val_spearman:    
+                                                               0.631            
+                                                               val_pearson:     
+                                                               0.646            
+
+Best checkpoint: /home/cccp/25m0803/RND/indic_comet_robustness/data/indic_comet_ckpt/checkpoints/indic-comet-epoch=5-val_kendall=0.470.ckpt
+Best val_kendall: 0.46965670585632324

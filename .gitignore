@@ -11,9 +11,6 @@ data/indic_comet_test.csv
 data/idf/
 
 # SLURM logs
-slurm_logs/
-*.out
-*.err
 
 # Watcher logs
 submit_watcher.log

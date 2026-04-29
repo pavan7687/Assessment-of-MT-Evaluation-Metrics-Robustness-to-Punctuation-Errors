@@ -1,0 +1,37 @@
+Loading Indic-COMET model...
+Model loaded
+Loaded 54 rows
+
+Scoring broken source translations...
+
+Scoring clean source translations...
+
+============================================================
+INDIC-COMET ROBUSTNESS RESULTS
+============================================================
+Broken source MT  - Mean score: 0.5472
+Clean source MT   - Mean score: 0.5822
+Score difference  - Mean:       0.0350
+Score difference  - Std:        0.1836
+
+System-level scores:
+  Broken source: 0.5472
+  Clean source:  0.5822
+
+Rows where broken > clean: 20/54
+Rows where clean > broken: 34/54
+
+Per punct_type analysis:
+               broken_mean  clean_mean  diff_mean  count
+punct_type                                              
+Colon               0.6932      0.7328     0.0396      3
+Comma               0.5503      0.5582     0.0079     38
+Em Dash             0.7833      0.6491    -0.1342      1
+Hyphen              0.3649      0.5623     0.1974      3
+Parenthesis         0.4278      0.4729     0.0450      2
+Question Mark       0.7944      0.7958     0.0013      1
+Quotes              0.3418      0.4740     0.1321      2
+Semi Colon          0.4614      0.7203     0.2589      2
+Slash               0.7100      0.7808     0.0708      2
+
+Scores saved to scores/indic_comet_scores.csv

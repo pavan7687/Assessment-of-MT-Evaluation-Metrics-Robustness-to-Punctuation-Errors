@@ -1,0 +1,54 @@
+Loading xCOMET-XL...
+Model loaded
+Loaded 54 rows
+
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+xCOMET-XL (QE MODE) SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.3753
+QE_B (broken_src + gt):          0.5631
+QE_C (clean_src + mt_broken):    0.3769
+QE_D (clean_src + gt):           0.5732
+QE_random (random_src + mt):     0.1887
+QE_empty (empty_src + mt):       0.2217
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9873
+QE_A vs QE_B (mt_broken vs gt):        0.4426
+QE_A vs QE_random (vs random src):     0.4249
+QE_A vs QE_empty (vs empty src):       0.5195
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.1865
+Score drop with empty source:  0.1536
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.5631
+QE_A (broken_src + mt_broken) mean: 0.3753
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 45/54
+
+--- Error Spans (first 3 sentences) ---
+
+Row 1: Chanting the choir raised the volume as the celebrant intone...
+  Broken MT errors: []
+  GT errors:        [{'text': 'धर्मगुरू प्रार्थना म्हणत असताना,', 'confidence': 0.4932275712490082, 'severity': 'critical', 'start': 0, 'end': 32}, {'text': 'घोष करणाऱ्या गायकवृंदाने आवाज वाढवला.', 'confidence': 0.5513808131217957, 'severity': 'critical', 'start': 33, 'end': 70}]
+
+Row 2: A six-month-old calf was submitted for examination, showing ...
+  Broken MT errors: [{'text': '६ महिन्यांची एक कादंबरी परीक्षण करण्यात आली, जे सर्व चार पैरोंमध्ये लॅमेनेस प्रदर्शित होते', 'confidence': 0.6302160024642944, 'severity': 'critical', 'start': 0, 'end': 90}, {'text': 'जो जन्मानंतर लवकरच उपस्थित होते', 'confidence': 0.6405684351921082, 'severity': 'critical', 'start': 91, 'end': 123}]
+  GT errors:        [{'text': 'वासराला चार', 'confidence': 0.453091025352478, 'severity': 'critical', 'start': 40, 'end': 52}, {'text': 'पायांत लंगडेपणा दिसत', 'confidence': 0.4840550720691681, 'severity': 'critical', 'start': 54, 'end': 75}, {'text': 'सुरू झाला', 'confidence': 0.4542151391506195, 'severity': 'critical', 'start': 100, 'end': 110}]
+
+Row 3: Planning authorities should provide alternative locations fo...
+  Broken MT errors: [{'text': 'प्लॅनिंग प्राधिकरण छोट्या उद्योगांसाठी वैकल्प', 'confidence': 0.48332151770591736, 'severity': 'critical', 'start': 0, 'end': 45}, {'text': 'ठिकाणी प्रदान करावे', 'confidence': 0.5263617038726807, 'severity': 'critical', 'start': 47, 'end': 67}, {'text': 'जो एक आवासीय क्षेत्रात आक्रामक आहे किंवा असेल', 'confidence': 0.4968695640563965, 'severity': 'critical', 'start': 68, 'end': 114}]
+  GT errors:        [{'text': 'लहान', 'confidence': 0.3069106340408325, 'severity': 'major', 'start': 20, 'end': 25}, {'text': 'निवासी', 'confidence': 0.3382982909679413, 'severity': 'critical', 'start': 83, 'end': 90}, {'text': 'ात', 'confidence': 0.3306654989719391, 'severity': 'critical', 'start': 98, 'end': 100}, {'text': 'क्षेप', 'confidence': 0.36004364490509033, 'severity': 'critical', 'start': 102, 'end': 107}, {'text': 'र्ह', 'confidence': 0.322748064994812, 'severity': 'critical', 'start': 108, 'end': 111}, {'text': 'किंवा असतील', 'confidence': 0.3686867356300354, 'severity': 'critical', 'start': 116, 'end': 128}]
+
+Scores saved to scores/xcomet_smart_test.csv

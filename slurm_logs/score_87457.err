@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/cccp/25m0803/RND/indic_comet_robustness/scripts/score_with_indic_comet.py", line 70, in <module>
+    main()
+  File "/home/cccp/25m0803/RND/indic_comet_robustness/scripts/score_with_indic_comet.py", line 15, in main
+    model = load_from_checkpoint(ckpt_path)
+  File "/home/cccp/25m0803/miniconda3/envs/indic_comet_env/lib/python3.10/site-packages/comet/models/__init__.py", line 123, in load_from_checkpoint
+    raise Exception(f"hparams.yaml file is missing from {parent_folder}!")
+Exception: hparams.yaml file is missing from data/indic_comet_ckpt!

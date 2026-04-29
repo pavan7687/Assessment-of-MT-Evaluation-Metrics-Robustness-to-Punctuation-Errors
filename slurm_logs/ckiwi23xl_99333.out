@@ -1,0 +1,40 @@
+Loading CometKiwi-23-XL...
+Model loaded
+Loaded 54 rows
+
+QE_A: broken_src + mt_broken
+QE_B: broken_src + gt
+QE_C: clean_src + mt_broken
+QE_D: clean_src + gt
+QE_random
+QE_empty
+
+======================================================================
+CometKiwi-23-XL SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.3394
+QE_B (broken_src + gt):          0.6589
+QE_C (clean_src + mt_broken):    0.3262
+QE_D (clean_src + gt):           0.6632
+QE_random (random_src + mt):     -0.3055
+QE_empty (empty_src + mt):       0.0006
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9960
+QE_A vs QE_B (mt_broken vs gt):        0.3916
+QE_A vs QE_random (vs random src):     0.2110
+QE_A vs QE_empty (vs empty src):       0.6205
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.6450
+Score drop with empty source:  0.3388
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.6589
+QE_A (broken_src + mt_broken) mean: 0.3394
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 48/54
+
+Scores saved to scores/cometkiwi23xl_smart_test.csv

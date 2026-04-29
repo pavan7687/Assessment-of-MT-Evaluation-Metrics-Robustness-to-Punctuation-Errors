@@ -1,0 +1,89 @@
+Device: cuda
+Loaded 10000 clean English sentences
+  Comma: 2676 candidates available (will sample up to 20000)
+  Apostrophe: 432 candidates available (will sample up to 20000)
+  Semi Colon: 0 candidates available (will sample up to 20000)
+  Colon: 363 candidates available (will sample up to 20000)
+  Quotes: 185 candidates available (will sample up to 20000)
+  Parenthesis: 250 candidates available (will sample up to 20000)
+  Hyphen: 591 candidates available (will sample up to 20000)
+  Question Mark: 564 candidates available (will sample up to 20000)
+  Slash: 29 candidates available (will sample up to 20000)
+
+Total candidate pairs: 5090
+Loading M2M100...
+
+Translating clean sources...
+  translated 16/5090
+  translated 816/5090
+  translated 1616/5090
+  translated 2416/5090
+  translated 3216/5090
+  translated 4016/5090
+  translated 4816/5090
+
+Translating broken sources...
+  translated 16/5090
+  translated 816/5090
+  translated 1616/5090
+  translated 2416/5090
+  translated 3216/5090
+  translated 4016/5090
+  translated 4816/5090
+
+Loading LaBSE for filtering...
+
+======================================================================
+FILTER RESULTS (main threshold: cosine < 0.98)
+======================================================================
+Total candidates: 5090
+Kept (<0.98):     3358  (66.0%)
+Dropped (>=0.98): 1732  (34.0%)
+
+======================================================================
+COSINE SIMILARITY DISTRIBUTION (for future stricter filtering)
+======================================================================
+  cosine < 0.70:    279  (  5.5%)
+  cosine < 0.80:    523  ( 10.3%)
+  cosine < 0.85:    807  ( 15.9%)
+  cosine < 0.90:   1328  ( 26.1%)
+  cosine < 0.95:   2354  ( 46.2%)
+  cosine < 0.98:   3358  ( 66.0%)
+  cosine < 0.99:   3787  ( 74.4%)
+
+  cosine mean:   0.9174
+  cosine median: 0.9563
+  cosine std:    0.1210
+
+======================================================================
+KEPT (< 0.98) PER PUNCT TYPE
+======================================================================
+punct_type
+Comma            1506
+Question Mark     499
+Hyphen            384
+Colon             310
+Apostrophe        268
+Parenthesis       193
+Quotes            177
+Slash              21
+Name: count, dtype: int64
+
+======================================================================
+ALL DATA PER PUNCT TYPE (regardless of filter)
+======================================================================
+punct_type
+Comma            2676
+Hyphen            591
+Question Mark     564
+Apostrophe        432
+Colon             363
+Parenthesis       250
+Quotes            185
+Slash              29
+Name: count, dtype: int64
+
+Files saved:
+  data/synthetic_pairs_filtered.csv  (kept, cosine < 0.98)
+  data/synthetic_pairs_identical.csv (dropped, cosine >= 0.98)
+  data/synthetic_pairs_all.csv       (everything, for custom filtering)

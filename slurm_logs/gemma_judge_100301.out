@@ -1,0 +1,143 @@
+Loading Gemma-2-9B-it...
+Loaded on cuda:0
+Loaded 54 rows
+
+[GEMBA] QE_A (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_B (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_C (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_D (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_random (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+[GEMBA] QE_empty (54 pairs)
+  10/54
+  20/54
+  30/54
+  40/54
+  50/54
+  54/54
+
+======================================================================
+GEMBA SMART vs DUMB  (Gemma-2-9B-it)
+======================================================================
+
+Valid: A=54, B=54, C=54, D=54, rand=54, empty=54
+
+--- Mean Scores ---
+QE_A: 74.07  QE_B: 93.98  QE_C: 73.33
+QE_D: 94.44  QE_random: 1.11  QE_empty: 61.76
+
+--- Pearson with QE_A ---
+vs QE_C: 0.9842  vs QE_B: 0.3944
+vs random: -0.0914  vs empty: 0.7295
+
+Drop (random): 72.96   Drop (empty): 12.31
+>> Model READS the source
+
+QE_B=93.98  QE_A=74.07
+>> SMART (recovers user intent)
+gt >= mt_broken: 53/54
+
+[AutoMQM v3] QE_A (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[AutoMQM v3] QE_B (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[AutoMQM v3] QE_C (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[AutoMQM v3] QE_D (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+[AutoMQM v3] QE_random (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=39
+  50/54  parsed=49
+  54/54  parsed=53
+
+[AutoMQM v3] QE_empty (54 pairs)
+  10/54  parsed=10
+  20/54  parsed=20
+  30/54  parsed=30
+  40/54  parsed=40
+  50/54  parsed=50
+  54/54  parsed=54
+
+======================================================================
+AutoMQM v3 SMART vs DUMB  (Gemma-2-9B-it)
+======================================================================
+
+Valid: A=53, B=54, C=53, D=54, rand=53, empty=54
+
+--- Mean Scores ---
+QE_A: 75.47  QE_B: 92.04  QE_C: 75.57
+QE_D: 92.59  QE_random: 8.21  QE_empty: 19.26
+
+--- Pearson with QE_A ---
+vs QE_C: 0.9869  vs QE_B: 0.3469
+vs random: 0.4667  vs empty: 0.2699
+
+Drop (random): 67.26   Drop (empty): 56.21
+>> Model READS the source
+
+QE_B=92.04  QE_A=75.47
+>> SMART (recovers user intent)
+gt >= mt_broken: 52/53
+
+Saved to scores/gemma_llm_judge.csv

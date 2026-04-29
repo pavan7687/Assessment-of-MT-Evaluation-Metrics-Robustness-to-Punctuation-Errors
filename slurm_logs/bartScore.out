@@ -1,0 +1,127 @@
+Device: cpu
+Loading mBART-50...
+Model loaded
+Loaded 54 rows
+
+QE_A: broken_src + mt_broken
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+QE_B: broken_src + gt
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+QE_C: clean_src + mt_broken
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+QE_D: clean_src + gt
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+QE_random
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+QE_empty
+  4/54
+  8/54
+  12/54
+  16/54
+  20/54
+  24/54
+  28/54
+  32/54
+  36/54
+  40/54
+  44/54
+  48/54
+  52/54
+  54/54
+
+======================================================================
+BARTScore (mBART-50) SMART vs DUMB TEST RESULTS
+======================================================================
+Note: BARTScore outputs log-probabilities (negative). Higher (less negative) = better.
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   -4.5583
+QE_B (broken_src + gt):          -4.9176
+QE_C (clean_src + mt_broken):    -4.6485
+QE_D (clean_src + gt):           -4.7655
+QE_random (random_src + mt):     -7.8262
+QE_empty (empty_src + mt):       -7.1997
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9776
+QE_A vs QE_B (mt_broken vs gt):        0.4604
+QE_A vs QE_random (vs random src):     0.6984
+QE_A vs QE_empty (vs empty src):       0.5762
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 3.2680 (positive = random is worse)
+Score drop with empty source:  2.6414
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       -4.9176
+QE_A (broken_src + mt_broken) mean: -4.5583
+>> Evidence for DUMB (surface matching only)
+Sentences where gt logprob >= mt_broken: 24/54
+
+Scores saved to scores/bartscore_smart_test.csv
+(indic_comet_env) [25m0803@login2 indic_comet_robustness]$ 

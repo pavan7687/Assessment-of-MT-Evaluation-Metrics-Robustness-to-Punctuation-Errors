@@ -1,0 +1,53 @@
+Device: cuda
+Loading XLM-RoBERTa-large...
+Computing IDF from Samanantar corpus...
+  EN: 10000 docs, 11632 unique tokens
+  MR: 10000 docs, 5775 unique tokens
+Loaded 54 rows
+
+Encoding + scoring condition A...
+  mean=0.8372
+
+Encoding + scoring condition B...
+  mean=0.8284
+
+Encoding + scoring condition C...
+  mean=0.8368
+
+Encoding + scoring condition D...
+  mean=0.8315
+
+Encoding + scoring condition random...
+  mean=0.8115
+
+Encoding + scoring condition empty...
+  mean=0.0000
+
+======================================================================
+YiSi-2 (no-SRL, XLM-R-large, IDF=Samanantar-10k) SMART vs DUMB
+======================================================================
+
+--- Mean Scores (0-1) ---
+QE_A (broken_src + mt_broken):   0.8372
+QE_B (broken_src + gt):          0.8284
+QE_C (clean_src + mt_broken):    0.8368
+QE_D (clean_src + gt):           0.8315
+QE_random (random_src + mt):     0.8115
+QE_empty (empty_src + mt):       0.0000
+
+--- Pearson Correlations with QE_A ---
+QE_A vs QE_C (broken vs clean src):    0.9855
+QE_A vs QE_B (mt_broken vs gt):        0.3795
+QE_A vs QE_random (vs random src):     0.4315
+QE_A vs QE_empty (vs empty src):       nan
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.0258
+Score drop with empty source:  0.8372
+>> Model READS the source
+
+QE_B mean: 0.8284   QE_A mean: 0.8372
+>> Evidence for SMART (recovers user intent)
+Sentences where gt >= mt_broken: 10/54
+
+Saved to scores/yisi2_smart_test.csv

@@ -1,0 +1,41 @@
+Loaded 2354 rows
+
+======================================================================
+BARTSCORE
+======================================================================
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+BARTScore SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   -5.2293
+QE_B (broken_src + gt):          -5.0752
+QE_C (clean_src + mt_broken):    -5.3391
+QE_D (clean_src + gt):           -4.8428
+QE_random (random_src + mt):     -8.5081
+QE_empty (empty_src + mt):       -7.4996
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C (broken vs clean src)      P=0.9756  S=0.9713  K=0.8750
+QE_A vs QE_B (mt_broken vs gt)          P=0.5882  S=0.6280  K=0.4592
+QE_A vs QE_random (vs random src)       P=0.5425  S=0.5302  K=0.3761
+QE_A vs QE_empty  (vs empty src)        P=0.5732  S=0.5379  K=0.3799
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 3.2788
+Score drop with empty source:  2.2703
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       -5.0752
+QE_A (broken_src + mt_broken) mean: -5.2293
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 1288/2354
+
+Scores saved to scores/synth_v095_bart_smart.csv

@@ -1,0 +1,65 @@
+Sun Apr  5 14:15:36 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    Off |   00000000:2C:00.0 Off |                    0 |
+| N/A   32C    P0             83W /  350W |       1MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+---
+Loaded 54 rows
+Loading M2M100_418M model from local path...
+Using device: cuda
+
+Translating sent_written (broken source)...
+  Translated 8/54
+  Translated 16/54
+  Translated 24/54
+  Translated 32/54
+  Translated 40/54
+  Translated 48/54
+  Translated 54/54
+
+Translating sent_meant (clean source)...
+  Translated 8/54
+  Translated 16/54
+  Translated 24/54
+  Translated 32/54
+  Translated 40/54
+  Translated 48/54
+  Translated 54/54
+
+Translations saved to translations/translations.csv
+
+--- Row 1 ---
+  Broken src:  Chanting the choir raised the volume as the celebrant intoned the prayer.
+  MT broken:   गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गाण्यासारखाच गा
+  Clean src:   Chanting, the choir raised the volume as the celebrant intoned the prayer.
+  MT clean:    गाण्यासारखेच, कोरने प्रार्थनावर प्रार्थना करण्यासारखेच वजन वाढला.
+  Reference:   धर्मगुरू प्रार्थना म्हणत असताना, घोष करणाऱ्या गायकवृंदाने आवाज वाढवला.
+
+--- Row 2 ---
+  Broken src:  A six-month-old calf was submitted for examination, showing lameness in all four
+  MT broken:   ६ महिन्यांची एक कादंबरी परीक्षण करण्यात आली, जे सर्व चार पैरोंमध्ये लॅमेनेस प्रद
+  Clean src:   A six-month-old calf was submitted for examination, showing lameness in all four
+  MT clean:    ६ महिन्यांची एक कल्फ परीक्षण करण्यात आली होती, ज्यामध्ये चार पैरोंमध्ये लॅमेनेस 
+  Reference:   तपासणीसाठी आणलेल्या सहा महिन्यांच्या एका वासराला चारही पायांत लंगडेपणा दिसत होता
+
+--- Row 3 ---
+  Broken src:  Planning authorities should provide alternative locations for small businesses w
+  MT broken:   प्लॅनिंग प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासी
+  Clean src:   Planning authorities should provide alternative locations for small businesses, 
+  MT clean:    योजना प्राधिकरण छोट्या उद्योगांसाठी वैकल्पिक ठिकाणी प्रदान करावे, जो एक आवासीय क
+  Reference:   नियोजन प्राधिकरणांनी लहान व्यवसायांसाठी पर्यायी जागा उपलब्ध करून दिल्या पाहिजेत,

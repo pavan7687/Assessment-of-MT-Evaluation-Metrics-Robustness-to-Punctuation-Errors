@@ -1,0 +1,42 @@
+Loaded 2354 rows
+
+======================================================================
+YISI-2
+======================================================================
+Computing IDF tables...
+Scoring QE_A: broken_src + mt_broken...
+Scoring QE_B: broken_src + gt (pseudo=mt_clean)...
+Scoring QE_C: clean_src + mt_broken...
+Scoring QE_D: clean_src + gt...
+Scoring QE_random: random_src + mt_broken...
+Scoring QE_empty: empty_src + mt_broken...
+
+======================================================================
+YiSi-2 SMART vs DUMB TEST RESULTS
+======================================================================
+
+--- Mean Scores ---
+QE_A (broken_src + mt_broken):   0.8401
+QE_B (broken_src + gt):          0.8412
+QE_C (clean_src + mt_broken):    0.8400
+QE_D (clean_src + gt):           0.8471
+QE_random (random_src + mt):     0.8078
+QE_empty (empty_src + mt):       0.0000
+
+--- Correlations with QE_A (Pearson / Spearman / Kendall) ---
+QE_A vs QE_C (broken vs clean src)      P=0.9824  S=0.9754  K=0.8888
+QE_A vs QE_B (mt_broken vs gt)          P=0.6746  S=0.7283  K=0.5839
+QE_A vs QE_random (vs random src)       P=0.1535  S=0.1000  K=0.0691
+QE_A vs QE_empty  (vs empty src)        P=nan  S=nan  K=nan
+
+--- Smart vs Dumb Analysis ---
+Score drop with random source: 0.0323
+Score drop with empty source:  0.8401
+>> Model READS the source
+
+QE_B (broken_src + gt) mean:       0.8412
+QE_A (broken_src + mt_broken) mean: 0.8401
+>> Evidence for SMART (recovers user intent)
+Sentences where gt scores >= mt_broken: 1251/2354
+
+Scores saved to scores/synth_v095_yisi2_smart.csv
